@@ -1,0 +1,56 @@
+{
+  "geometry": "Boat.fbx",
+  "box001TriangleCounts": [
+    18819,
+    4860,
+    2010,
+    1064,
+    444,
+    772,
+    872,
+    488,
+    144,
+    3698,
+    424,
+    6311,
+    10315
+  ],
+  "box001OriginalPlayCanvasMaterialIds": [
+    225757015,
+    225768495,
+    225751230,
+    225751230,
+    225751422,
+    225751409,
+    225751422,
+    225751428,
+    225751422,
+    225751422,
+    225768495,
+    225751409,
+    313171931
+  ],
+  "materialNames": [
+    "Body Copy",
+    "MatteTelGrey",
+    "Body",
+    "Body",
+    "New_Body_mat",
+    "Body_base",
+    "New_Body_mat",
+    "Chrome Copy",
+    "New_Body_mat",
+    "New_Body_mat",
+    "MatteTelGrey",
+    "Body_base",
+    "White_Wood (1)"
+  ],
+  "PlayCanvasOriginalHullIndexes": [
+    1,
+    11
+  ],
+  "PlayCanvasOriginalDoorIndexes": [
+    1
+  ],
+  "PlayCanvasOriginalFloorIndex": 12
+}

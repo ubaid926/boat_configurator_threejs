@@ -1,0 +1,1540 @@
+[
+  {
+    "gltfMaterialIndex": 0,
+    "name": "Chrome Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4396571738409188,
+          0.4396571738409188,
+          0.4396571738409188,
+          1
+        ],
+        "roughnessFactor": 0
+      },
+      "name": "Chrome Copy",
+      "normalTexture": {
+        "index": 0,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751428
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 1,
+    "name": "SeatBase Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.33245153634617935,
+          0.33245153634617935,
+          0.33245153634617935,
+          1
+        ],
+        "metallicFactor": 0.05,
+        "roughnessFactor": 0.6499999999999999
+      },
+      "name": "SeatBase Copy",
+      "occlusionTexture": {
+        "index": 1,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751313
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 2,
+    "name": "SeatBase Copy Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.75,
+        "roughnessFactor": 0.6499999999999999
+      },
+      "name": "SeatBase Copy Copy",
+      "occlusionTexture": {
+        "index": 1,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751303
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 3,
+    "name": "Seat2 Copy Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4396571738409188,
+          0.13563332965520566,
+          0.043735029256973465,
+          1
+        ],
+        "metallicFactor": 0.02,
+        "roughnessFactor": 0.44999999999999996
+      },
+      "name": "Seat2 Copy Copy",
+      "normalTexture": {
+        "index": 3,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 2,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751260,
+      225751418,
+      225751419,
+      225751427
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 4,
+    "name": "Seat2 Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2704977910130658,
+          0.11443537382697373,
+          0.012286488356915872,
+          1
+        ],
+        "metallicFactor": 0.05,
+        "roughnessFactor": 0.44999999999999996
+      },
+      "name": "Seat2 Copy",
+      "normalTexture": {
+        "index": 3,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 2,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751258,
+      225751415,
+      225751423,
+      225751426
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 5,
+    "name": "Table Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.75,
+        "roughnessFactor": 0.6499999999999999
+      },
+      "name": "Table Copy",
+      "occlusionTexture": {
+        "index": 5,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751295
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 6,
+    "name": "Table_Tex",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8,
+        "baseColorTexture": {
+          "index": 6
+        }
+      },
+      "name": "Table_Tex",
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            0.006512090792594475,
+            0.006512090792594475,
+            0.006512090792594475
+          ]
+        }
+      },
+      "occlusionTexture": {
+        "index": 5,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751296
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 7,
+    "name": "Table Copy Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.5,
+        "roughnessFactor": 0.6499999999999999
+      },
+      "name": "Table Copy Copy",
+      "occlusionTexture": {
+        "index": 5,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751297
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 8,
+    "name": "Chrome",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1301364766903643,
+          0.1301364766903643,
+          0.1301364766903643,
+          1
+        ],
+        "roughnessFactor": 0.32200000000000006
+      },
+      "name": "Chrome",
+      "normalTexture": {
+        "index": 0,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751256
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 9,
+    "name": "Door white",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.127,
+        "roughnessFactor": 0.3789
+      },
+      "name": "Door white",
+      "normalTexture": {
+        "index": 0,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 7,
+        "texCoord": 1,
+        "strength": 0.8
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      246873626
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 10,
+    "name": "Door",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.33245153634617935,
+          0.33245153634617935,
+          0.33245153634617935,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.75
+      },
+      "name": "Door",
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "occlusionTexture": {
+        "index": 7,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751316
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 11,
+    "name": "Body Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.439,
+        "roughnessFactor": 0.6758
+      },
+      "name": "Body Copy",
+      "normalTexture": {
+        "index": 0,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 8,
+        "texCoord": 1,
+        "strength": 0.8
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751235,
+      225751254,
+      225751429,
+      225757015,
+      225757054,
+      225757127,
+      225757228,
+      225757628,
+      247174042
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 12,
+    "name": "BaseFront Copy Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5647115057049292,
+          0.5647115057049292,
+          0.5647115057049292,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.75
+      },
+      "name": "BaseFront Copy Copy",
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "occlusionTexture": {
+        "index": 8,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751405,
+      225751425
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 13,
+    "name": "BaseFront Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.06662593864377289,
+          0.06662593864377289,
+          0.06662593864377289,
+          1
+        ],
+        "metallicFactor": 0.874,
+        "roughnessFactor": 0.46659999999999996
+      },
+      "name": "BaseFront Copy",
+      "normalTexture": {
+        "index": 0,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 9,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751273,
+      225751421
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 14,
+    "name": "Body Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.439,
+        "roughnessFactor": 0.6758
+      },
+      "name": "Body Copy",
+      "normalTexture": {
+        "index": 0,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 10,
+        "texCoord": 1,
+        "strength": 0.8
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751235,
+      225751254,
+      225751429,
+      225757015,
+      225757054,
+      225757127,
+      225757228,
+      225757628,
+      247174042
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 15,
+    "name": "BaseFront Copy Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5647115057049292,
+          0.5647115057049292,
+          0.5647115057049292,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.75
+      },
+      "name": "BaseFront Copy Copy",
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "occlusionTexture": {
+        "index": 10,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751405,
+      225751425
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 16,
+    "name": "BaseFront Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.06662593864377289,
+          0.06662593864377289,
+          0.06662593864377289,
+          1
+        ],
+        "metallicFactor": 0.705,
+        "roughnessFactor": 0.4223
+      },
+      "name": "BaseFront Copy",
+      "normalTexture": {
+        "index": 0,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 10,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751273,
+      225751421
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 17,
+    "name": "Body Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.439,
+        "roughnessFactor": 0.6758
+      },
+      "name": "Body Copy",
+      "normalTexture": {
+        "index": 0,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 11,
+        "texCoord": 1,
+        "strength": 1.14
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751235,
+      225751254,
+      225751429,
+      225757015,
+      225757054,
+      225757127,
+      225757228,
+      225757628,
+      247174042
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 18,
+    "name": "Cockpit Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.65,
+        "roughnessFactor": 0.44999999999999996,
+        "baseColorTexture": {
+          "index": 13
+        }
+      },
+      "name": "Cockpit Copy",
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "occlusionTexture": {
+        "index": 12,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751252,
+      225751287
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 19,
+    "name": "Cockpit Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.03189603307301153,
+          0.03189603307301153,
+          0.03189603307301153,
+          1
+        ],
+        "metallicFactor": 0.76,
+        "roughnessFactor": 0.1009
+      },
+      "name": "Cockpit Copy",
+      "occlusionTexture": {
+        "index": 12,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751252,
+      225751287
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 20,
+    "name": "Steering",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.10702310297826761,
+          0.10702310297826761,
+          0.10702310297826761,
+          1
+        ],
+        "roughnessFactor": 0.6377
+      },
+      "name": "Steering",
+      "occlusionTexture": {
+        "index": 14,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751308
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 21,
+    "name": "Steering Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.033104766570885055,
+          0.033104766570885055,
+          0.033104766570885055,
+          1
+        ],
+        "metallicFactor": 0.423,
+        "roughnessFactor": 0.7897
+      },
+      "name": "Steering Copy",
+      "occlusionTexture": {
+        "index": 14,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751311
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 22,
+    "name": "Seat2",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.04518620438567554,
+          0.04518620438567554,
+          0.04518620438567554,
+          1
+        ],
+        "metallicFactor": 0.85,
+        "roughnessFactor": 0.25
+      },
+      "name": "Seat2",
+      "normalTexture": {
+        "index": 0,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 4,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751245,
+      225751413
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 23,
+    "name": "Seat2 Copy Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4396571738409188,
+          0.13563332965520566,
+          0.043735029256973465,
+          1
+        ],
+        "metallicFactor": 0.01,
+        "roughnessFactor": 0.44999999999999996,
+        "metallicRoughnessTexture": {
+          "index": 4,
+          "texCoord": 1
+        }
+      },
+      "name": "Seat2 Copy Copy",
+      "normalTexture": {
+        "index": 3,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              0.8,
+              0.8
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 4,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751260,
+      225751418,
+      225751419,
+      225751427
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 24,
+    "name": "Seat2 Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2704977910130658,
+          0.11443537382697373,
+          0.012286488356915872,
+          1
+        ],
+        "metallicFactor": 0.05,
+        "roughnessFactor": 0.44999999999999996,
+        "metallicRoughnessTexture": {
+          "index": 4,
+          "texCoord": 1
+        }
+      },
+      "name": "Seat2 Copy",
+      "normalTexture": {
+        "index": 3,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              0.7,
+              0.7
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 4,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751258,
+      225751415,
+      225751423,
+      225751426
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 25,
+    "name": "Seat2",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.04518620438567554,
+          0.04518620438567554,
+          0.04518620438567554,
+          1
+        ],
+        "metallicFactor": 0.85,
+        "roughnessFactor": 0.25
+      },
+      "name": "Seat2",
+      "normalTexture": {
+        "index": 0,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 15,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751245,
+      225751413
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 26,
+    "name": "Seat2 Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2704977910130658,
+          0.11443537382697373,
+          0.012286488356915872,
+          1
+        ],
+        "metallicFactor": 0.05,
+        "roughnessFactor": 0.44999999999999996,
+        "metallicRoughnessTexture": {
+          "index": 15,
+          "texCoord": 1
+        }
+      },
+      "name": "Seat2 Copy",
+      "normalTexture": {
+        "index": 3,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              0.7,
+              0.7
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 15,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751258,
+      225751415,
+      225751423,
+      225751426
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 27,
+    "name": "Seat2 Copy Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4396571738409188,
+          0.13563332965520566,
+          0.043735029256973465,
+          1
+        ],
+        "metallicFactor": 0.01,
+        "roughnessFactor": 0.44999999999999996,
+        "metallicRoughnessTexture": {
+          "index": 15,
+          "texCoord": 1
+        }
+      },
+      "name": "Seat2 Copy Copy",
+      "normalTexture": {
+        "index": 3,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              0.8,
+              0.8
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 15,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751260,
+      225751418,
+      225751419,
+      225751427
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 28,
+    "name": "Body Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7912979403326302,
+          0.7912979403326302,
+          0.7912979403326302,
+          1
+        ],
+        "metallicFactor": 0.211,
+        "roughnessFactor": 0.2053
+      },
+      "name": "Body Copy",
+      "normalTexture": {
+        "index": 0,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 16,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751235,
+      225751254,
+      225751429,
+      225757015,
+      225757054,
+      225757127,
+      225757228,
+      225757628,
+      247174042
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 29,
+    "name": "Plastic",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.01599629336550963,
+          0.01520851442291271,
+          0.01520851442291271,
+          1
+        ],
+        "metallicFactor": 0.131,
+        "roughnessFactor": 0.6925
+      },
+      "name": "Plastic"
+    },
+    "playcanvasPossibleAssetIds": [
+      225751269
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 30,
+    "name": "Black",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.03189603307301153,
+          0.03189603307301153,
+          0.03189603307301153,
+          1
+        ],
+        "metallicFactor": 0.186,
+        "roughnessFactor": 0.583
+      },
+      "name": "Black"
+    },
+    "playcanvasPossibleAssetIds": [
+      225751268
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 31,
+    "name": "Antena",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.411,
+        "roughnessFactor": 0.571,
+        "baseColorTexture": {
+          "index": 13
+        }
+      },
+      "name": "Antena",
+      "occlusionTexture": {
+        "index": 17,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751285
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 32,
+    "name": "Blue_Met_LRD",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5332764040105052,
+          0.5332764040105052,
+          0.5332764040105052,
+          1
+        ],
+        "metallicFactor": 0.23,
+        "roughnessFactor": 0.22,
+        "baseColorTexture": {
+          "index": 19
+        }
+      },
+      "name": "Blue_Met_LRD",
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0.4
+        }
+      },
+      "normalTexture": {
+        "index": 20,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 18,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225756645,
+      225756708,
+      226144010
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 33,
+    "name": "White",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4232676699860717,
+          0.4232676699860717,
+          0.4232676699860717,
+          1
+        ],
+        "metallicFactor": 0.186,
+        "roughnessFactor": 0.583
+      },
+      "name": "White"
+    },
+    "playcanvasPossibleAssetIds": [
+      225751281,
+      225751408
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 34,
+    "name": "RoofAsset Copy Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7912979403326302,
+          0.7912979403326302,
+          0.7912979403326302,
+          1
+        ],
+        "metallicFactor": 0.75,
+        "roughnessFactor": 0.498
+      },
+      "name": "RoofAsset Copy Copy",
+      "occlusionTexture": {
+        "index": 21,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751289
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 35,
+    "name": "Glass",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.11697066775851084,
+          0.11697066775851084,
+          0.11697066775851084,
+          0.457
+        ],
+        "roughnessFactor": 0
+      },
+      "name": "Glass",
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0.228
+        }
+      },
+      "alphaMode": "BLEND"
+    },
+    "playcanvasPossibleAssetIds": [
+      225751257
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 36,
+    "name": "RoofAsset",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4019777798321958,
+          0.4019777798321958,
+          0.4019777798321958,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.75
+      },
+      "name": "RoofAsset",
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "occlusionTexture": {
+        "index": 21,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751276
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 37,
+    "name": "Seat2 Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2704977910130658,
+          0.11443537382697373,
+          0.012286488356915872,
+          1
+        ],
+        "metallicFactor": 0.05,
+        "roughnessFactor": 0.44999999999999996,
+        "metallicRoughnessTexture": {
+          "index": 22,
+          "texCoord": 1
+        }
+      },
+      "name": "Seat2 Copy",
+      "normalTexture": {
+        "index": 3,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              1.2,
+              1.2
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 22,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751258,
+      225751415,
+      225751423,
+      225751426
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 38,
+    "name": "Seat2 Copy Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4396571738409188,
+          0.13563332965520566,
+          0.043735029256973465,
+          1
+        ],
+        "metallicFactor": 0.01,
+        "roughnessFactor": 0.44999999999999996,
+        "metallicRoughnessTexture": {
+          "index": 22,
+          "texCoord": 1
+        }
+      },
+      "name": "Seat2 Copy Copy",
+      "normalTexture": {
+        "index": 3,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              1.2,
+              1.2
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 22,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751260,
+      225751418,
+      225751419,
+      225751427
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 39,
+    "name": "Body Copy",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.127,
+        "roughnessFactor": 0.3789
+      },
+      "name": "Body Copy",
+      "normalTexture": {
+        "index": 0,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 23,
+        "texCoord": 1,
+        "strength": 0.8
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751235,
+      225751254,
+      225751429,
+      225757015,
+      225757054,
+      225757127,
+      225757228,
+      225757628,
+      247174042
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 40,
+    "name": "MatteTelGrey",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.38132601143253014,
+          0.38132601143253014,
+          0.38132601143253014,
+          1
+        ],
+        "metallicFactor": 0.108,
+        "roughnessFactor": 0.22
+      },
+      "name": "MatteTelGrey",
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0.4
+        }
+      },
+      "normalTexture": {
+        "index": 20,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 23,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225768495
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 41,
+    "name": "Body",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.042311410620809675,
+          0.042311410620809675,
+          0.042311410620809675,
+          1
+        ],
+        "metallicFactor": 0.029,
+        "roughnessFactor": 0.9099
+      },
+      "name": "Body",
+      "normalTexture": {
+        "index": 0,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 23,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751230
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 42,
+    "name": "New_Body_mat",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5647115057049292,
+          0.5647115057049292,
+          0.5647115057049292,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.6499999999999999
+      },
+      "name": "New_Body_mat",
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            0.08021982031446832,
+            0.08021982031446832,
+            0.08021982031446832
+          ]
+        }
+      },
+      "occlusionTexture": {
+        "index": 23,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751422
+    ],
+    "ambiguous": false
+  },
+  {
+    "gltfMaterialIndex": 43,
+    "name": "Body_base",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4910208498478356,
+          0.4910208498478356,
+          0.4910208498478356,
+          1
+        ],
+        "metallicFactor": 0.11,
+        "roughnessFactor": 0.7388
+      },
+      "name": "Body_base",
+      "normalTexture": {
+        "index": 0,
+        "texCoord": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "scale": [
+              25,
+              25
+            ]
+          }
+        }
+      },
+      "occlusionTexture": {
+        "index": 23,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      225751409,
+      225771353
+    ],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 44,
+    "name": "Default Material",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.75
+      },
+      "name": "Default Material",
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "playcanvasPossibleAssetIds": [],
+    "ambiguous": true
+  },
+  {
+    "gltfMaterialIndex": 45,
+    "name": "White_Wood (1)",
+    "glbMaterial": {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.847,
+        "roughnessFactor": 0.5806,
+        "baseColorTexture": {
+          "index": 26,
+          "texCoord": 1
+        }
+      },
+      "name": "White_Wood (1)",
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "extensions": {
+        "KHR_materials_ior": {
+          "ior": 1
+        }
+      },
+      "normalTexture": {
+        "index": 27,
+        "texCoord": 1
+      },
+      "occlusionTexture": {
+        "index": 25,
+        "texCoord": 1
+      }
+    },
+    "playcanvasPossibleAssetIds": [
+      313171931
+    ],
+    "ambiguous": false
+  }
+]

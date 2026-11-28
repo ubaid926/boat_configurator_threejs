@@ -1,0 +1,1556 @@
+[
+  {
+    "id": "83e351ca-f869-467b-a303-832a22e4e79a",
+    "name": "Main Camera",
+    "parent": "d9a8f471-e604-11ea-97ae-026349a27a7c",
+    "components": {
+      "script": {
+        "enabled": true,
+        "order": [
+          "mouseInput",
+          "touchInput",
+          "orbitCamera",
+          "bloom",
+          "horizonFog"
+        ],
+        "scripts": {
+          "touchInput": {
+            "enabled": true,
+            "attributes": {
+              "orbitSensitivity": 0.4,
+              "distanceSensitivity": 0.12
+            }
+          },
+          "orbitCamera": {
+            "enabled": true,
+            "attributes": {
+              "distanceMax": 15,
+              "distanceMin": 8,
+              "pitchAngleMax": 90,
+              "pitchAngleMin": 2,
+              "inertiaFactor": 0,
+              "focusEntity": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+              "frameOnStart": true
+            }
+          },
+          "mouseInput": {
+            "enabled": true,
+            "attributes": {
+              "orbitSensitivity": 0.3,
+              "distanceSensitivity": 0.15
+            }
+          },
+          "bloom": {
+            "enabled": true,
+            "attributes": {
+              "bloomIntensity": 1,
+              "bloomThreshold": 0.9,
+              "blurAmount": 2
+            }
+          },
+          "horizonFog": {
+            "enabled": false,
+            "attributes": {
+              "bandWidth": 0.3,
+              "strength": 2.75,
+              "skySampleOffset": 0.055
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "14f75531-2646-463b-8bd8-cbd54f46185c",
+    "name": "Water",
+    "parent": "d9a8f471-e604-11ea-97ae-026349a27a7c",
+    "components": {
+      "script": {
+        "enabled": true,
+        "order": [
+          "water",
+          "oceanController",
+          "oceanSpectrum",
+          "oceanSpectrumAnimation",
+          "oceanInverseFFT",
+          "oceanCascade2",
+          "oceanSurface"
+        ],
+        "scripts": {
+          "water": {
+            "enabled": false,
+            "attributes": {
+              "waveHeight": 1,
+              "foamIntensity": 0.75,
+              "waveSpeed": 0.85,
+              "customNormalMap1": null,
+              "customNormalMap2": null,
+              "customFoamMap1": null,
+              "customFoamMap2": null
+            }
+          },
+          "oceanController": {
+            "enabled": true,
+            "attributes": {}
+          },
+          "oceanSpectrum": {
+            "enabled": true,
+            "attributes": {}
+          },
+          "oceanSpectrumAnimation": {
+            "enabled": true,
+            "attributes": {}
+          },
+          "oceanInverseFFT": {
+            "enabled": true,
+            "attributes": {}
+          },
+          "oceanSurface": {
+            "enabled": true,
+            "attributes": {
+              "waveGain": 15,
+              "oceanSpan": 500,
+              "subdivisions": 128,
+              "normalStrength": 1,
+              "detailStrength": 0.65,
+              "foamStrength": 0.9,
+              "deepStrength": 0.05,
+              "choppiness": 0.35,
+              "compressionFoam": 0.75,
+              "visualWaveStrength": 0.45,
+              "waterBrightness": 1.15,
+              "skyReflection": 0.85,
+              "crestFoam": 0.8,
+              "waveIrregularity": 0.65,
+              "reflectionSoftness": 0.55,
+              "microRipple": 1,
+              "foamVisibility": 0.9,
+              "sunGlitter": 1.74,
+              "cubemapReflection": 0.45,
+              "cubemapExposure": 0.85,
+              "foamCoverage": 0.45,
+              "fineRipple": 0.8,
+              "maxWaveHeight": 0.85
+            }
+          },
+          "oceanCascade2": {
+            "enabled": true,
+            "attributes": {}
+          }
+        }
+      },
+      "render": {
+        "enabled": true,
+        "type": "plane",
+        "asset": null,
+        "materialAssets": [
+          225751093
+        ],
+        "layers": [
+          1001
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "26082405-b48e-406b-9a74-6f594844ed48",
+    "name": "Cube",
+    "parent": "d9a8f471-e604-11ea-97ae-026349a27a7c",
+    "components": {
+      "model": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751076,
+        "materialAsset": null,
+        "castShadows": true,
+        "castShadowsLightmap": false,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "layers": [
+          0
+        ],
+        "batchGroupId": null
+      },
+      "script": {
+        "enabled": true,
+        "order": [
+          "float"
+        ],
+        "scripts": {
+          "float": {
+            "enabled": true,
+            "attributes": {}
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "name": "SeaFox",
+    "parent": "d9a8f471-e604-11ea-97ae-026349a27a7c",
+    "components": {
+      "script": {
+        "enabled": true,
+        "order": [
+          "float"
+        ],
+        "scripts": {
+          "float": {
+            "enabled": true,
+            "attributes": {}
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "75c5ba2c-5acc-4d62-8dff-2dbbce60f46d",
+    "name": "SM2_SeaFox368_Details_1",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751372,
+        "materialAssets": [
+          225751428
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "1872eded-bbb8-49d9-b96d-7dd3cc7db108",
+    "name": "SM2_SeaFox368_Seat_base",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751369,
+        "materialAssets": [
+          225751313,
+          225751303,
+          225751303,
+          225751313
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "8f18766b-1262-4a77-9ff2-486cfb01049e",
+    "name": "SM2_SeaFox368_Couch",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751373,
+        "materialAssets": [
+          225751427,
+          225751426,
+          225751426,
+          225751426
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "6a2b8fb8-b627-40c9-8999-b916515bbf4b",
+    "name": "SM2_SeaFox368_Table",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751374,
+        "materialAssets": [
+          225751295,
+          225751295,
+          225751296,
+          225751295,
+          225751297
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "90201235-9fd0-4c65-b877-b783ca22ba89",
+    "name": "SM2_SeaFox368_Anchor",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751378,
+        "materialAssets": [
+          225751256
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "606cdf99-8947-4139-941a-e8677184b3cc",
+    "name": "SM2_SeaFox368_Door",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751380,
+        "materialAssets": [
+          246873626,
+          225751316,
+          246873626,
+          225751256
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "bc5acc40-aa2e-4e26-81c8-e2496f2f4259",
+    "name": "SM2_SeaFox368_Base_Front",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751375,
+        "materialAssets": [
+          225757127,
+          225751256,
+          225751405,
+          225751273,
+          225751256,
+          225751405,
+          225751256,
+          225751273
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "d4ad8a76-d798-4843-b6a3-ee9786a265d7",
+    "name": "SM2_SeaFox368_Base_Rear",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751376,
+        "materialAssets": [
+          225757054,
+          225751425,
+          225751421,
+          225751256,
+          225751425,
+          225751256,
+          225751425,
+          225751425,
+          225751421
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "7dfca355-8b60-4239-b2c2-05bcd82341fd",
+    "name": "SM2_SeaFox368_Cockpit",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751387,
+        "materialAssets": [
+          225757228,
+          225751252,
+          225751256,
+          225751252,
+          225751252,
+          225751252,
+          225751252,
+          225751287
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "47fe0e18-89f0-41c4-b2aa-88d98f12b343",
+    "name": "SM2_SeaFox368_Steering",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751377,
+        "materialAssets": [
+          225751308,
+          225751311
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "a93efb5b-7462-45b1-9afe-497bec1ea2b9",
+    "name": "SM2_SeaFox368_Seats_2",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751379,
+        "materialAssets": [
+          225751245,
+          225751260,
+          225751258,
+          225751258
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "cbc3ece8-5e09-447b-9202-d3d0b5f04230",
+    "name": "SM2_SeaFox368_Seats_1",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751381,
+        "materialAssets": [
+          225751413,
+          225751415,
+          225751418,
+          225751415
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "83840ae8-ab4b-474d-8d94-d3a682100845",
+    "name": "SM2_SeaFox368_Roof",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751382,
+        "materialAssets": [
+          225757628
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "0e796c25-59cc-49e5-8396-972e1cd3a774",
+    "name": "SM2_SeaFox368_Brake_L",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751383,
+        "materialAssets": [
+          225751269
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "64b3a98a-1e9a-470c-a801-25c0d4d03193",
+    "name": "SM2_SeaFox368_Brake_cyl_L",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751385,
+        "materialAssets": [
+          225751269,
+          225751269,
+          225751256,
+          225751256
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "56fa5c0b-b211-44d2-9e0f-5e1007be8663",
+    "name": "SM2_SeaFox368_Audio",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751384,
+        "materialAssets": [
+          225751269,
+          225751268
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "37bcba66-d820-4edf-b5b8-bbba5077541f",
+    "name": "SM2_SeaFox368_antenna",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751386,
+        "materialAssets": [
+          225751285
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "f3c93f58-8f06-415a-a682-a87bdf5d82ac",
+    "name": "SM2_F350C_body001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751389,
+        "materialAssets": [
+          225756708,
+          225756708,
+          225756708
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "4d3c4cd5-240e-4670-9ba0-e9cc38f46802",
+    "name": "SM2_F350C_body001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751389,
+        "materialAssets": [
+          225756708,
+          225756708,
+          225756708
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "80b21da3-eba0-4184-8d6e-6d7fd3710ac3",
+    "name": "SM2_F350C_body001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751389,
+        "materialAssets": [
+          225756708,
+          225756708,
+          225756708
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "a1039d08-3882-4cb7-831d-36890dde89ed",
+    "name": "NS_F350C_body_screws001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751393,
+        "materialAssets": [
+          225751256
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "2011718a-d05c-4577-be9e-94bc90408c00",
+    "name": "NS_F350C_cable_004",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751404,
+        "materialAssets": [
+          225751268,
+          225751268,
+          225751268
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "c8fb1889-4da6-4f86-b635-99ad4ebd2b40",
+    "name": "SM2_F350C_prop001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751401,
+        "materialAssets": [
+          225751269,
+          225751269,
+          225751269,
+          225751269
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "1dd47709-cb39-4681-b258-761ac6363533",
+    "name": "SM2_F350C_mount_unit001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751391,
+        "materialAssets": [
+          225751408,
+          225751408,
+          225751408,
+          225751408
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "e481cd47-6993-4513-8c44-66715ac5b8d1",
+    "name": "SM2_F350C_mount_unit001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751391,
+        "materialAssets": [
+          225751408,
+          225751408,
+          225751408,
+          225751408
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "6c411252-77d1-4528-a905-1fc30012f61e",
+    "name": "SM2_F350C_mount_unit001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751391,
+        "materialAssets": [
+          225751408,
+          225751408,
+          225751408,
+          225751408
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "b0f74537-57b9-4f89-9713-147e948b5515",
+    "name": "SM2_F350C_rotation_unit001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751390,
+        "materialAssets": [
+          225751408,
+          225751408
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "5152844a-3a8a-489b-8c1b-42b28fb643e6",
+    "name": "SM2_F350C_rotation_unit001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751390,
+        "materialAssets": [
+          225751408,
+          225751408
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "3168f211-f988-47f0-80f7-844d03cbb4c2",
+    "name": "SM2_F350C_rotation_unit001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751390,
+        "materialAssets": [
+          225751408,
+          225751408
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "6f081d18-4c8a-4ddf-9092-04d7820055ee",
+    "name": "SM2_F350C_hydraulics001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751392,
+        "materialAssets": [
+          225751269,
+          225751256,
+          225751256
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "e5fab1e5-dd71-466a-9ee1-d95fbfc69b8f",
+    "name": "Body_Screws",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751406,
+        "materialAssets": [
+          225751256,
+          225751256,
+          225751256,
+          225751256
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "7532b583-9d73-4c72-8449-45901a6bddd8",
+    "name": "Logo",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751396,
+        "materialAssets": [
+          225751256
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "ff9d4ba2-ecda-400d-a58a-19418115b6bb",
+    "name": "Roof_Asset",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751397,
+        "materialAssets": [
+          225751289,
+          225751256,
+          225751257,
+          225751276,
+          225751256
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "a9c60ac2-fb41-4380-a5bf-b760d0cd56c2",
+    "name": "SM_SeaFox368_Seat_3",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751400,
+        "materialAssets": [
+          225751423,
+          225751419,
+          225751423,
+          225751256
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "19085caa-5788-4c61-9b26-4744b439e6d4",
+    "name": "Glass",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751399,
+        "materialAssets": [
+          225751257
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "0f58cd8b-c680-4715-92ab-1965622d00c9",
+    "name": "Box001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751398,
+        "materialAssets": [
+          225757015,
+          225768495,
+          225751230,
+          225751230,
+          225751422,
+          225751409,
+          225751422,
+          225751428,
+          225751422,
+          225751422,
+          225751422,
+          225768495,
+          225751409
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "0e577d4b-27b5-484b-854c-631022071ce3",
+    "name": "SM2_F350C_prop001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751401,
+        "materialAssets": [
+          225751269,
+          225751269,
+          225751269,
+          225751269
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "b8a24e58-52fa-4550-8c0a-6055ecc676a5",
+    "name": "SM2_F350C_prop001",
+    "parent": "a6adf982-49a1-4f1f-b44b-98e66a1435f7",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225751401,
+        "materialAssets": [
+          225751269,
+          225751269,
+          225751269,
+          225751269
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "670310e3-179d-457c-a7a2-51a07ea4ea31",
+    "name": "Scripts",
+    "parent": "d9a8f471-e604-11ea-97ae-026349a27a7c",
+    "components": {
+      "script": {
+        "enabled": true,
+        "order": [
+          "htmlHandler",
+          "changeMaterial"
+        ],
+        "scripts": {
+          "htmlHandler": {
+            "enabled": true,
+            "attributes": {}
+          },
+          "changeMaterial": {
+            "enabled": true,
+            "attributes": {
+              "materialBoat": 225768495,
+              "materialBoatTint": 246802207,
+              "boat": "33b4aa88-7c6b-4371-9fa2-f2cf9a10bc08",
+              "strip": "4c84e377-c125-4698-9d67-1837dd2590f9",
+              "whiteStripsMaterial": 227417574,
+              "materialDoor": 225751316,
+              "materialDoorTint": 246803667,
+              "door": "606cdf99-8947-4139-941a-e8677184b3cc",
+              "blackFloorMat": 312510391,
+              "whiteFloorMat": 313171931
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "4c84e377-c125-4698-9d67-1837dd2590f9",
+    "name": "Strip",
+    "parent": "d9a8f471-e604-11ea-97ae-026349a27a7c",
+    "components": {
+      "script": {
+        "enabled": true,
+        "order": [
+          "float"
+        ],
+        "scripts": {
+          "float": {
+            "enabled": true,
+            "attributes": {}
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "800d4cfe-1621-4ba9-b068-81d906a59efe",
+    "name": "Object001",
+    "parent": "4c84e377-c125-4698-9d67-1837dd2590f9",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 225773364,
+        "materialAssets": [
+          225751281
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "a1081306-81af-4366-ae14-1dbb6acd579e",
+    "name": "Boat_Detail",
+    "parent": "d9a8f471-e604-11ea-97ae-026349a27a7c",
+    "components": {
+      "script": {
+        "enabled": true,
+        "order": [
+          "float"
+        ],
+        "scripts": {
+          "float": {
+            "enabled": true,
+            "attributes": {}
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "734ca339-2f84-47e6-9965-bd9eca6ab383",
+    "name": "Object001",
+    "parent": "a1081306-81af-4366-ae14-1dbb6acd579e",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 226143514,
+        "materialAssets": [
+          226144010
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "07341416-7854-475e-9106-47c59ec10715",
+    "name": "boat _detail",
+    "parent": "d9a8f471-e604-11ea-97ae-026349a27a7c",
+    "components": {
+      "script": {
+        "enabled": true,
+        "order": [
+          "float"
+        ],
+        "scripts": {
+          "float": {
+            "enabled": true,
+            "attributes": {}
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "b675b55b-58c2-4b37-b6a2-71ad9c09d260",
+    "name": "Object002",
+    "parent": "07341416-7854-475e-9106-47c59ec10715",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 227417576,
+        "materialAssets": [
+          227417574
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null
+      }
+    }
+  },
+  {
+    "id": "5f723e2b-053e-48ac-b1a4-96bf401619e6",
+    "name": "Box001",
+    "parent": "1d26f0aa-3559-4c21-818b-00b15df54b20",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 311203238,
+        "materialAssets": [
+          225757015,
+          225768495,
+          225751230,
+          225751230,
+          225751422,
+          225751409,
+          225751422,
+          225751428,
+          225751422,
+          225751422,
+          225768495,
+          225751409,
+          311203244
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null,
+        "aabbCenter": null,
+        "aabbHalfExtents": null,
+        "shadowCascadeMask": 255
+      }
+    }
+  },
+  {
+    "id": "33b4aa88-7c6b-4371-9fa2-f2cf9a10bc08",
+    "name": "Box001",
+    "parent": "0879dace-df9f-4e52-837b-9d97d5018c56",
+    "components": {
+      "render": {
+        "enabled": true,
+        "type": "asset",
+        "asset": 313155922,
+        "materialAssets": [
+          225757015,
+          225768495,
+          225751230,
+          225751230,
+          225751422,
+          225751409,
+          225751422,
+          225751428,
+          225751422,
+          225751422,
+          225768495,
+          225751409,
+          313171931
+        ],
+        "layers": [
+          0
+        ],
+        "batchGroupId": null,
+        "castShadows": true,
+        "castShadowsLightmap": true,
+        "receiveShadows": true,
+        "lightmapped": false,
+        "lightmapSizeMultiplier": 1,
+        "isStatic": false,
+        "rootBone": null,
+        "aabbCenter": null,
+        "aabbHalfExtents": null,
+        "shadowCascadeMask": 255
+      }
+    }
+  }
+]

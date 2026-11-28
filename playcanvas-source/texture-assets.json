@@ -1,0 +1,2980 @@
+{
+  "225751062": {
+    "assetId": 225751062,
+    "name": "metal_normals.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "metal_normals.png",
+      "hash": "3ba34328252027f0611844cfd5074269",
+      "size": 184208,
+      "variants": {
+        "basis": {
+          "filename": "metal_normals.basis",
+          "hash": "edf59945701f9a9943bb4f2d882b3e62",
+          "size": 42598,
+          "sizeGzip": 42470,
+          "opt": 8,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/assets/pc-cube/textures/metal_normals.basis"
+        }
+      },
+      "url": "files/assets/225751062/1/metal_normals.png"
+    },
+    "sourceAsset": null
+  },
+  "225751084": {
+    "assetId": 225751084,
+    "name": "plastic_gloss.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "plastic_gloss.png",
+      "hash": "7a3a310460a4474427566bc5cd7f842c",
+      "size": 186205,
+      "variants": {
+        "basis": {
+          "filename": "plastic_gloss.basis",
+          "hash": "486fa4d400b8afb5468d1b29e696a8c8",
+          "size": 46181,
+          "sizeGzip": 46161,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/assets/pc-cube/textures/plastic_gloss.basis"
+        }
+      },
+      "url": "files/assets/225751084/1/plastic_gloss.png"
+    },
+    "sourceAsset": null
+  },
+  "225751086": {
+    "assetId": 225751086,
+    "name": "Concrete_AO.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "Concrete_AO.jpg",
+      "hash": "aad573b1bf64b5f3b6bb88991cb77d5c",
+      "size": 22778,
+      "variants": {
+        "basis": {
+          "filename": "Concrete_AO.basis",
+          "hash": "5132ac7463846d6e1c943f358063b799",
+          "size": 19243,
+          "sizeGzip": 19205,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/assets/pc-cube/textures/Concrete_AO.basis"
+        }
+      },
+      "url": "files/assets/225751086/1/Concrete_AO.jpg"
+    },
+    "sourceAsset": null
+  },
+  "225751090": {
+    "assetId": 225751090,
+    "name": "gold_AO.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "gold_AO.jpg",
+      "hash": "148a275739327ab6c3a97e8b7169922f",
+      "size": 3710,
+      "variants": {
+        "basis": {
+          "filename": "gold_AO.basis",
+          "hash": "a389af6abc5fe13321549b933e3d126d",
+          "size": 5976,
+          "sizeGzip": 5969,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/assets/pc-cube/textures/gold_AO.basis"
+        }
+      },
+      "url": "files/assets/225751090/1/gold_AO.jpg"
+    },
+    "sourceAsset": null
+  },
+  "225751092": {
+    "assetId": 225751092,
+    "name": "plastic_normals.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "plastic_normals.png",
+      "hash": "91ad4513a71814b80cf25a829d9cd943",
+      "size": 210587,
+      "variants": {
+        "basis": {
+          "filename": "plastic_normals.basis",
+          "hash": "3d688d4499a7f5bf5d9aa4f96d0fe25c",
+          "size": 17914,
+          "sizeGzip": 17756,
+          "opt": 8,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/assets/pc-cube/textures/plastic_normals.basis"
+        }
+      },
+      "url": "files/assets/225751092/1/plastic_normals.png"
+    },
+    "sourceAsset": null
+  },
+  "225751095": {
+    "assetId": 225751095,
+    "name": "metal_gloss.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "metal_gloss.png",
+      "hash": "17413c334007d7d9f205fc521bd65e0b",
+      "size": 146382,
+      "variants": {
+        "basis": {
+          "filename": "metal_gloss.basis",
+          "hash": "9d97c0085c5dd8307325052fc5c17f7d",
+          "size": 39180,
+          "sizeGzip": 39187,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/assets/pc-cube/textures/metal_gloss.basis"
+        }
+      },
+      "url": "files/assets/225751095/1/metal_gloss.png"
+    },
+    "sourceAsset": null
+  },
+  "225751165": {
+    "assetId": 225751165,
+    "name": "sunflowers_puresky_2k-cube_posx.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_posx.png",
+      "size": 2790085,
+      "hash": "95186386e54b22c672b16ab83b6bba86",
+      "variants": {},
+      "url": "assets/Cubemap/sunflowers_puresky_2k-cube_posx.png"
+    },
+    "sourceAsset": null
+  },
+  "225751167": {
+    "assetId": 225751167,
+    "name": "sunflowers_puresky_2k-cube_posz.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_posz.png",
+      "size": 2910977,
+      "hash": "83143bccd43c875aaff55a9c1d0bd939",
+      "variants": {},
+      "url": "assets/Cubemap/sunflowers_puresky_2k-cube_posz.png"
+    },
+    "sourceAsset": null
+  },
+  "225751168": {
+    "assetId": 225751168,
+    "name": "sunflowers_puresky_2k-cube_posy.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_posy.png",
+      "size": 3437042,
+      "hash": "1c3874683555c0b7c947fba50ba0a885",
+      "variants": {},
+      "url": "assets/Cubemap/sunflowers_puresky_2k-cube_posy.png"
+    },
+    "sourceAsset": null
+  },
+  "225751169": {
+    "assetId": 225751169,
+    "name": "sunflowers_puresky_2k-cube_negz.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_negz.png",
+      "size": 2425348,
+      "hash": "5b397401b568ef8473e74ab9578e4b7a",
+      "variants": {},
+      "url": "assets/Cubemap/sunflowers_puresky_2k-cube_negz.png"
+    },
+    "sourceAsset": null
+  },
+  "225751170": {
+    "assetId": 225751170,
+    "name": "sunflowers_puresky_2k-cube_negx.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_negx.png",
+      "size": 2524331,
+      "hash": "400f6082fc520fd79b2b512ad034ea6b",
+      "variants": {},
+      "url": "assets/Cubemap/sunflowers_puresky_2k-cube_negx.png"
+    },
+    "sourceAsset": null
+  },
+  "225751171": {
+    "assetId": 225751171,
+    "name": "sunflowers_puresky_2k-cube_negy.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_negy.png",
+      "size": 1466842,
+      "hash": "eae5f16dad8292d9fa97360947496ec1",
+      "variants": {},
+      "url": "assets/Cubemap/sunflowers_puresky_2k-cube_negy.png"
+    },
+    "sourceAsset": null
+  },
+  "225751172": {
+    "assetId": 225751172,
+    "name": "height1blur.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 8,
+      "rgbm": false,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "height1blur.png",
+      "size": 262794,
+      "hash": "aac1fdc68065836b60105eb5bde3b49e",
+      "variants": {
+        "basis": {
+          "filename": "height1blur.basis",
+          "hash": "db280c70603e23a3f4ecebdba33bfb05",
+          "size": 47350,
+          "sizeGzip": 47342,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Materials/height1blur.basis"
+        }
+      },
+      "url": "files/assets/225751172/1/height1blur.png"
+    },
+    "sourceAsset": null
+  },
+  "225751173": {
+    "assetId": 225751173,
+    "name": "Copy of height1blur.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 8,
+      "rgbm": false,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "Copy of height1blur.png",
+      "size": 189083,
+      "hash": "35b2b654e9ac25cba443f8467a1ec4d2",
+      "variants": {
+        "basis": {
+          "filename": "Copy of height1blur.basis",
+          "hash": "fcd4cf27d99e4e93b4ecfa6cf1351834",
+          "size": 38115,
+          "sizeGzip": 38098,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Materials/Copy%20of%20height1blur.basis"
+        }
+      },
+      "url": "files/assets/225751173/1/Copy%20of%20height1blur.png"
+    },
+    "sourceAsset": null
+  },
+  "225751174": {
+    "assetId": 225751174,
+    "name": "vcube_c03.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "vcube_c03.png",
+      "hash": "8a1d6360ad3288b6833c16b10ac5d9a9",
+      "size": 68905,
+      "url": "assets/Materials/vcube_c03.png"
+    },
+    "sourceAsset": null
+  },
+  "225751176": {
+    "assetId": 225751176,
+    "name": "vcube_c04.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "vcube_c04.png",
+      "hash": "a3335327ab758b110b098538cbb6b72a",
+      "size": 45853,
+      "url": "assets/Materials/vcube_c04.png"
+    },
+    "sourceAsset": null
+  },
+  "225751178": {
+    "assetId": 225751178,
+    "name": "vcube_c05.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "vcube_c05.png",
+      "hash": "2597adfd2000e16ccae95da79c3b1e9f",
+      "size": 44085,
+      "url": "assets/Materials/vcube_c05.png"
+    },
+    "sourceAsset": null
+  },
+  "225751179": {
+    "assetId": 225751179,
+    "name": "vcube_c02.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "vcube_c02.png",
+      "hash": "712cd053f721f23e827d30355037aee5",
+      "size": 84540,
+      "url": "assets/Materials/vcube_c02.png"
+    },
+    "sourceAsset": null
+  },
+  "225751181": {
+    "assetId": 225751181,
+    "name": "vcube_c00.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "vcube_c00.png",
+      "hash": "363c4deb3cfc69bffa22bddc59ce0030",
+      "size": 43433,
+      "url": "assets/Materials/vcube_c00.png"
+    },
+    "sourceAsset": null
+  },
+  "225751185": {
+    "assetId": 225751185,
+    "name": "vcube_c01.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "vcube_c01.png",
+      "hash": "914e0f490a1501dbd811c57a9aafe2b6",
+      "size": 45238,
+      "url": "assets/Materials/vcube_c01.png"
+    },
+    "sourceAsset": null
+  },
+  "225751220": {
+    "assetId": 225751220,
+    "name": "Yamaha_V8_F350C_prop_normal.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Yamaha_V8_F350C_prop_normal.png",
+      "hash": "832adff72b12dc3ae11daa11c8e51ca8",
+      "size": 94013,
+      "variants": {},
+      "url": "assets/Tex/Body001/Yamaha_V8_F350C_prop_normal.png"
+    },
+    "sourceAsset": null
+  },
+  "225751229": {
+    "assetId": 225751229,
+    "name": "SM2_F350C_body001_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_F350C_body001_VRayAOMap.png",
+      "hash": "b48bdf7e98c2e724102aa7fb6192bf4a",
+      "size": 224446,
+      "variants": {
+        "basis": {
+          "filename": "SM2_F350C_body001_VRayAOMap.basis",
+          "hash": "bf2bad74cc52c56bee42ad34b1911004",
+          "size": 108571,
+          "sizeGzip": 108449,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Body001/SM2_F350C_body001_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751229/1/SM2_F350C_body001_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751233": {
+    "assetId": 225751233,
+    "name": "Logo_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Logo_VRayAOMap.png",
+      "hash": "b0f9e91237b7e9ed64eda05605c8d62f",
+      "size": 148954,
+      "variants": {
+        "basis": {
+          "filename": "Logo_VRayAOMap.basis",
+          "hash": "52f838cd7b50bdb2d1d0422f256953ab",
+          "size": 72577,
+          "sizeGzip": 72407,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Logo/Logo_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751233/1/Logo_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751234": {
+    "assetId": 225751234,
+    "name": "Logo_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Logo_VRayRawTotalLightingMap.png",
+      "hash": "bdf56e41e92cdb8e2f0bb18b553b3bb7",
+      "size": 368693,
+      "variants": {
+        "basis": {
+          "filename": "Logo_VRayRawTotalLightingMap.basis",
+          "hash": "6f0fc055739e4a10abc06c43ed070d4d",
+          "size": 82771,
+          "sizeGzip": 82667,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Logo/Logo_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751234/1/Logo_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751236": {
+    "assetId": 225751236,
+    "name": "SM2_SeaFox368_Base_Front_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Base_Front_VRayRawTotalLightingMap.png",
+      "hash": "a43fc6eb136c36265cb74d0ddbd7be4a",
+      "size": 939444,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Base_Front_VRayRawTotalLightingMap.basis",
+          "hash": "856b0a19c50af038fcea764f270c7bfe",
+          "size": 174236,
+          "sizeGzip": 173974,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/BaseFront/SM2_SeaFox368_Base_Front_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751236/1/SM2_SeaFox368_Base_Front_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751237": {
+    "assetId": 225751237,
+    "name": "Box001_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Box001_VRayAOMap.png",
+      "hash": "a7025ee8e7895ba1a5eaf1b066a94ce7",
+      "size": 344373,
+      "variants": {
+        "basis": {
+          "filename": "Box001_VRayAOMap.basis",
+          "hash": "f85f72ca0eb74db0128791ad49c02cb6",
+          "size": 137622,
+          "sizeGzip": 137524,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Body/Box001_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751237/1/Box001_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751239": {
+    "assetId": 225751239,
+    "name": "SM_SeaFox368_Seat_3_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM_SeaFox368_Seat_3_VRayAOMap.png",
+      "hash": "a3dc1adbfd093f0da6eb70556076be3b",
+      "size": 324856,
+      "variants": {
+        "basis": {
+          "filename": "SM_SeaFox368_Seat_3_VRayAOMap.basis",
+          "hash": "38c32965aaaa9fdd3e4f67565c0a0cd3",
+          "size": 130214,
+          "sizeGzip": 130128,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/seats/Seat3/SM_SeaFox368_Seat_3_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751239/1/SM_SeaFox368_Seat_3_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751241": {
+    "assetId": 225751241,
+    "name": "SM2_SeaFox368_Seats_1_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Seats_1_VRayAOMap.png",
+      "hash": "bfb66f3f2a79b847e8bfae16f6d66f29",
+      "size": 520570,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Seats_1_VRayAOMap.basis",
+          "hash": "08c00e0ed2144e839161feaf3622e8b5",
+          "size": 185678,
+          "sizeGzip": 185533,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/seats/Seat1/SM2_SeaFox368_Seats_1_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751241/1/SM2_SeaFox368_Seats_1_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751244": {
+    "assetId": 225751244,
+    "name": "SM2_SeaFox368_Seats_2_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Seats_2_VRayAOMap.png",
+      "hash": "d8f8c4b6822465a4e6f75d397d525785",
+      "size": 461433,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Seats_2_VRayAOMap.basis",
+          "hash": "08b1e4ea6ba16440555e66f325fdd473",
+          "size": 166665,
+          "sizeGzip": 166517,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/seats/Seat2/SM2_SeaFox368_Seats_2_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751244/1/SM2_SeaFox368_Seats_2_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751246": {
+    "assetId": 225751246,
+    "name": "SM2_SeaFox368_Base_Rear_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Base_Rear_VRayAOMap.png",
+      "hash": "4a7312ed6d83f625c29c165373077f68",
+      "size": 564577,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Base_Rear_VRayAOMap.basis",
+          "hash": "cf077a5e6f4d2bc75d4edc803b94e657",
+          "size": 200716,
+          "sizeGzip": 200547,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/BaseRear/SM2_SeaFox368_Base_Rear_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751246/1/SM2_SeaFox368_Base_Rear_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751247": {
+    "assetId": 225751247,
+    "name": "SM2_SeaFox368_Base_Rear_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Base_Rear_VRayRawTotalLightingMap.png",
+      "hash": "3b57ab3f40e9b772e4f5c90ed2bd9831",
+      "size": 1328201,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Base_Rear_VRayRawTotalLightingMap.basis",
+          "hash": "1dbca5c773f7bda0b807bf120a54ba15",
+          "size": 237351,
+          "sizeGzip": 237080,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/BaseRear/SM2_SeaFox368_Base_Rear_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751247/1/SM2_SeaFox368_Base_Rear_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751249": {
+    "assetId": 225751249,
+    "name": "SM2_SeaFox368_Cockpit_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Cockpit_VRayAOMap.png",
+      "hash": "5499842befbad4fb021f644ccb078658",
+      "size": 471692,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Cockpit_VRayAOMap.basis",
+          "hash": "5a507bac0db39418cc436dfc7fd3301f",
+          "size": 169862,
+          "sizeGzip": 169783,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Cockpit/SM2_SeaFox368_Cockpit_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751249/1/SM2_SeaFox368_Cockpit_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751251": {
+    "assetId": 225751251,
+    "name": "SM2_SeaFox368_Cockpit_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Cockpit_VRayRawTotalLightingMap.png",
+      "hash": "cf69c8386c40727160347f025ed5b72b",
+      "size": 1178761,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Cockpit_VRayRawTotalLightingMap.basis",
+          "hash": "01e867edca50def1a810efb4bc38a922",
+          "size": 204011,
+          "sizeGzip": 203789,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Cockpit/SM2_SeaFox368_Cockpit_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751251/1/SM2_SeaFox368_Cockpit_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751265": {
+    "assetId": 225751265,
+    "name": "SM2_SeaFox368_Details_1_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Details_1_VRayAOMap.png",
+      "hash": "11727e0050c46d85f3275e785f5bb6ac",
+      "size": 753614,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Details_1_VRayAOMap.basis",
+          "hash": "393a9593dad3ea91c3b3b141840b134a",
+          "size": 271399,
+          "sizeGzip": 271069,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Details/SM2_SeaFox368_Details_1_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751265/1/SM2_SeaFox368_Details_1_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751266": {
+    "assetId": 225751266,
+    "name": "SM2_SeaFox368_Details_1_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Details_1_VRayRawTotalLightingMap.png",
+      "hash": "061a07a7e8251e7d515b398f2ba65214",
+      "size": 1640737,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Details_1_VRayRawTotalLightingMap.basis",
+          "hash": "ea18153d081aa160989d96d68761fe00",
+          "size": 318013,
+          "sizeGzip": 317582,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Details/SM2_SeaFox368_Details_1_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751266/1/SM2_SeaFox368_Details_1_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751272": {
+    "assetId": 225751272,
+    "name": "SM2_SeaFox368_Couch_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Couch_VRayRawTotalLightingMap.png",
+      "hash": "015d5726bf602e1c497817283078aae1",
+      "size": 1121001,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Couch_VRayRawTotalLightingMap.basis",
+          "hash": "3257fb04174e21fc7b7b2eefda63c16d",
+          "size": 166349,
+          "sizeGzip": 166228,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Couch/SM2_SeaFox368_Couch_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751272/1/SM2_SeaFox368_Couch_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751274": {
+    "assetId": 225751274,
+    "name": "SM2_SeaFox368_Roof_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Roof_VRayRawTotalLightingMap.png",
+      "hash": "77a8810450421b1e413f966662a3f021",
+      "size": 4869745,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Roof_VRayRawTotalLightingMap.basis",
+          "hash": "573d4a6dc04a9d53a8e5969e1793ecf5",
+          "size": 642280,
+          "sizeGzip": 641038,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Roof/SM2_SeaFox368_Roof_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751274/1/SM2_SeaFox368_Roof_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751275": {
+    "assetId": 225751275,
+    "name": "Roof_Asset_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Roof_Asset_VRayAOMap.png",
+      "hash": "75fa0a16fa689e621ed3b4bbd9c0c1ad",
+      "size": 575856,
+      "variants": {
+        "basis": {
+          "filename": "Roof_Asset_VRayAOMap.basis",
+          "hash": "77cb46107466d7d8ea56d0965edf72bb",
+          "size": 202776,
+          "sizeGzip": 202613,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/RoofAsset/Roof_Asset_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751275/1/Roof_Asset_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751278": {
+    "assetId": 225751278,
+    "name": "Roof_Asset_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Roof_Asset_VRayRawTotalLightingMap.png",
+      "hash": "fb94c446a7bbe08dbe6f4b9c257b280c",
+      "size": 1486529,
+      "variants": {
+        "basis": {
+          "filename": "Roof_Asset_VRayRawTotalLightingMap.basis",
+          "hash": "2a428976abbbd19c601d0fb6e50bf517",
+          "size": 252099,
+          "sizeGzip": 251796,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/RoofAsset/Roof_Asset_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751278/1/Roof_Asset_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751280": {
+    "assetId": 225751280,
+    "name": "SM2_SeaFox368_Roof_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Roof_VRayAOMap.png",
+      "hash": "106fefaeea8a748e8f99b4c6d4854c8d",
+      "size": 1228287,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Roof_VRayAOMap.basis",
+          "hash": "0ec43d17738cc64460726db3f3988d85",
+          "size": 374951,
+          "sizeGzip": 374000,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Roof/SM2_SeaFox368_Roof_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751280/1/SM2_SeaFox368_Roof_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751283": {
+    "assetId": 225751283,
+    "name": "SM2_SeaFox368_antenna_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_antenna_VRayRawTotalLightingMap.png",
+      "hash": "52d74b5b0d0c16d13b8f68c2e5e5cadc",
+      "size": 537619,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_antenna_VRayRawTotalLightingMap.basis",
+          "hash": "6c20a2267cb5e55b6f0a2ee6a6c86d77",
+          "size": 70286,
+          "sizeGzip": 70035,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Antenna/SM2_SeaFox368_antenna_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751283/1/SM2_SeaFox368_antenna_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751291": {
+    "assetId": 225751291,
+    "name": "SM2_SeaFox368_Table_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Table_VRayAOMap.png",
+      "hash": "c3418d829663f0ab184393ae0e394746",
+      "size": 241150,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Table_VRayAOMap.basis",
+          "hash": "b5f9f0e7d6a356989036576a73a62cfd",
+          "size": 108246,
+          "sizeGzip": 107967,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Table/SM2_SeaFox368_Table_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751291/1/SM2_SeaFox368_Table_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751292": {
+    "assetId": 225751292,
+    "name": "SM2_SeaFox368_Table_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Table_VRayRawTotalLightingMap.png",
+      "hash": "be137d76940e8a6b7f6b3f5f362e9391",
+      "size": 901341,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Table_VRayRawTotalLightingMap.basis",
+          "hash": "8b493c9d78577b876c00cb674e54aafe",
+          "size": 134180,
+          "sizeGzip": 134056,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Table/SM2_SeaFox368_Table_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751292/1/SM2_SeaFox368_Table_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751294": {
+    "assetId": 225751294,
+    "name": "SeaFox368_wood.jpeg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SeaFox368_wood.jpeg",
+      "hash": "487be76933c4dc2e96ec56106cea59f8",
+      "size": 952507,
+      "variants": {
+        "basis": {
+          "filename": "SeaFox368_wood.basis",
+          "hash": "06474c6fe121bde5217c247c0458e31b",
+          "size": 369279,
+          "sizeGzip": 366511,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Table/SeaFox368_wood.basis"
+        }
+      },
+      "url": "files/assets/225751294/1/SeaFox368_wood.jpeg"
+    },
+    "sourceAsset": null
+  },
+  "225751299": {
+    "assetId": 225751299,
+    "name": "SM2_SeaFox368_Seat_base_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Seat_base_VRayAOMap.png",
+      "hash": "2a5e2609ff5dc97bf21c6a72ec0cae2b",
+      "size": 429700,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Seat_base_VRayAOMap.basis",
+          "hash": "eb6e5291db2117b90ff2afd055680a98",
+          "size": 156170,
+          "sizeGzip": 155924,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/SeatBase/SM2_SeaFox368_Seat_base_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751299/1/SM2_SeaFox368_Seat_base_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751300": {
+    "assetId": 225751300,
+    "name": "SM2_SeaFox368_Seat_base_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Seat_base_VRayRawTotalLightingMap.png",
+      "hash": "1e1aac629e748b99ab3c93dddc8d0c45",
+      "size": 784306,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Seat_base_VRayRawTotalLightingMap.basis",
+          "hash": "10f51a13454fc5907b1f74e44cc05309",
+          "size": 150705,
+          "sizeGzip": 150439,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/SeatBase/SM2_SeaFox368_Seat_base_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751300/1/SM2_SeaFox368_Seat_base_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751307": {
+    "assetId": 225751307,
+    "name": "SM2_SeaFox368_Steering_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Steering_VRayAOMap.png",
+      "hash": "4dbdf188ddc2b57a855315c7032b6af9",
+      "size": 264019,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Steering_VRayAOMap.basis",
+          "hash": "79d3149378e7d3b2d11bf0f6c971ce2a",
+          "size": 104330,
+          "sizeGzip": 104200,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Steering/SM2_SeaFox368_Steering_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751307/1/SM2_SeaFox368_Steering_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751309": {
+    "assetId": 225751309,
+    "name": "SM2_SeaFox368_Steering_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Steering_VRayRawTotalLightingMap.png",
+      "hash": "6d09ca4d607cbadd4f2e67a53068da1f",
+      "size": 935406,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Steering_VRayRawTotalLightingMap.basis",
+          "hash": "4e63f254d34226bd6dbca4b6e8e205fa",
+          "size": 155220,
+          "sizeGzip": 155057,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Steering/SM2_SeaFox368_Steering_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751309/1/SM2_SeaFox368_Steering_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751312": {
+    "assetId": 225751312,
+    "name": "SM2_SeaFox368_Door_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Door_VRayAOMap.png",
+      "hash": "7119146feb6b4658cf9f548fc71d5100",
+      "size": 362772,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Door_VRayAOMap.basis",
+          "hash": "987876dbec8bdff561050c0a5445aa34",
+          "size": 126455,
+          "sizeGzip": 126254,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Door/SM2_SeaFox368_Door_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751312/1/SM2_SeaFox368_Door_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751318": {
+    "assetId": 225751318,
+    "name": "Yamaha_V8_F350C_logos_comp.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Yamaha_V8_F350C_logos_comp.jpg",
+      "size": 14638,
+      "hash": "300211cc35908053564e837d5876fdd4",
+      "variants": {
+        "basis": {
+          "filename": "Yamaha_V8_F350C_logos_comp.basis",
+          "hash": "c032dc2f74c47c2b9899ca06aea1b955",
+          "size": 11025,
+          "sizeGzip": 10706,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Body001/Yamaha_V8_F350C_logos_comp.basis"
+        }
+      },
+      "url": "files/assets/225751318/1/Yamaha_V8_F350C_logos_comp.jpg"
+    },
+    "sourceAsset": null
+  },
+  "225751319": {
+    "assetId": 225751319,
+    "name": "SM2_SeaFox368_Door_VRayRawTotalLightingMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Door_VRayRawTotalLightingMap.png",
+      "hash": "188f0d5b4946d324862433d75b409b8f",
+      "size": 1086005,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Door_VRayRawTotalLightingMap.basis",
+          "hash": "f603f18a4c2b4e31ba53815454172517",
+          "size": 180241,
+          "sizeGzip": 179785,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Door/SM2_SeaFox368_Door_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751319/1/SM2_SeaFox368_Door_VRayRawTotalLightingMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225751321": {
+    "assetId": 225751321,
+    "name": "SM2_F350C_body001_VRayRawTotalLightingMap.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_F350C_body001_VRayRawTotalLightingMap.jpg",
+      "size": 39265,
+      "hash": "7a0c776249a436ffdcb5fa1efe4b8c8c",
+      "variants": {
+        "basis": {
+          "filename": "SM2_F350C_body001_VRayRawTotalLightingMap.basis",
+          "hash": "66718d49492c110c0b53b06b4b48e4c7",
+          "size": 51382,
+          "sizeGzip": 51387,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Body001/SM2_F350C_body001_VRayRawTotalLightingMap.basis"
+        }
+      },
+      "url": "files/assets/225751321/1/SM2_F350C_body001_VRayRawTotalLightingMap.jpg"
+    },
+    "sourceAsset": null
+  },
+  "225751410": {
+    "assetId": 225751410,
+    "name": "T_Flakes_D3_Data.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "T_Flakes_D3_Data.jpg",
+      "size": 230222,
+      "hash": "b957020f09360c09571ffe637f3455b0",
+      "variants": {
+        "basis": {
+          "filename": "T_Flakes_D3_Data.basis",
+          "hash": "7db56ab76438a47b0f6f92bea09cd13f",
+          "size": 46980,
+          "sizeGzip": 46966,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Chrome/T_Flakes_D3_Data.basis"
+        }
+      },
+      "url": "files/assets/225751410/1/T_Flakes_D3_Data.jpg"
+    },
+    "sourceAsset": null
+  },
+  "225751411": {
+    "assetId": 225751411,
+    "name": "T_Flakes_D3_Data%20(1).jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "T_Flakes_D3_Data%20(1).jpg",
+      "size": 717643,
+      "hash": "7483182e2e28ca800a5856d2590f18e8",
+      "variants": {
+        "basis": {
+          "filename": "T_Flakes_D3_Data%20(1).basis",
+          "hash": "0146b7077cd40cb2dc17d063622a9af9",
+          "size": 170197,
+          "sizeGzip": 170221,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Chrome/T_Flakes_D3_Data%2520(1).basis"
+        }
+      },
+      "url": "files/assets/225751411/1/T_Flakes_D3_Data%2520(1).jpg"
+    },
+    "sourceAsset": null
+  },
+  "225751412": {
+    "assetId": 225751412,
+    "name": "T_Flakes_D2_Normal.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "T_Flakes_D2_Normal.jpg",
+      "size": 367902,
+      "hash": "c7d252932a01d66cb386cf34ae243b4d",
+      "variants": {
+        "basis": {
+          "filename": "T_Flakes_D2_Normal.basis",
+          "hash": "077ed7be9a3784c0639c94d01bc59098",
+          "size": 83015,
+          "sizeGzip": 82785,
+          "opt": 8,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Chrome/T_Flakes_D2_Normal.basis"
+        }
+      },
+      "url": "files/assets/225751412/1/T_Flakes_D2_Normal.jpg"
+    },
+    "sourceAsset": null
+  },
+  "225751414": {
+    "assetId": 225751414,
+    "name": "Leather030_2K-JPG_Roughness.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Leather030_2K-JPG_Roughness.jpg",
+      "size": 888220,
+      "hash": "58310b6ba352b79e329346aec012bf8d",
+      "variants": {
+        "basis": {
+          "filename": "Leather030_2K-JPG_Roughness.basis",
+          "hash": "1c1e49da588b2edaf1f15966e8a770b9",
+          "size": 211625,
+          "sizeGzip": 211655,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/seats/Leather030_2K-JPG_Roughness.basis"
+        }
+      },
+      "url": "files/assets/225751414/1/Leather030_2K-JPG_Roughness.jpg"
+    },
+    "sourceAsset": null
+  },
+  "225751420": {
+    "assetId": 225751420,
+    "name": "Leather030_2K-JPG_NormalGL.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Leather030_2K-JPG_NormalGL.jpg",
+      "size": 1259227,
+      "hash": "fc15bcf0a1b916d85aeb8c30776b144f",
+      "variants": {
+        "basis": {
+          "filename": "Leather030_2K-JPG_NormalGL.basis",
+          "hash": "e0e1b0fbea42f89ba150e1881df7a0e8",
+          "size": 348585,
+          "sizeGzip": 347696,
+          "opt": 8,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/seats/Leather030_2K-JPG_NormalGL.basis"
+        }
+      },
+      "url": "files/assets/225751420/1/Leather030_2K-JPG_NormalGL.jpg"
+    },
+    "sourceAsset": null
+  },
+  "225751424": {
+    "assetId": 225751424,
+    "name": "SM2_SeaFox368_Base_Front_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Base_Front_VRayAOMap.png",
+      "hash": "f6abdef31857b380b3581cd05883a8c5",
+      "size": 371207,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Base_Front_VRayAOMap.basis",
+          "hash": "61ed69189f97822357f4add2cadfafe3",
+          "size": 142165,
+          "sizeGzip": 142029,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/BaseFront/SM2_SeaFox368_Base_Front_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/225751424/1/SM2_SeaFox368_Base_Front_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "225755147": {
+    "assetId": 225755147,
+    "name": "belfast_sunset_puresky_2k-cube_posy.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "belfast_sunset_puresky_2k-cube_posy.png",
+      "size": 2290845,
+      "hash": "3a82cf48a90175343df9d249368ddea8",
+      "variants": {},
+      "url": "assets/assets/materials/cubemap/Belfast%20Sunset%20HDR%20Cubemap/belfast_sunset_puresky_2k-cube_posy.png"
+    },
+    "sourceAsset": null
+  },
+  "225755148": {
+    "assetId": 225755148,
+    "name": "belfast_sunset_puresky_2k-cube_posz.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "belfast_sunset_puresky_2k-cube_posz.png",
+      "size": 2154628,
+      "hash": "99355f532f931c75cbdb8ebf906d547c",
+      "variants": {},
+      "url": "assets/assets/materials/cubemap/Belfast%20Sunset%20HDR%20Cubemap/belfast_sunset_puresky_2k-cube_posz.png"
+    },
+    "sourceAsset": null
+  },
+  "225755149": {
+    "assetId": 225755149,
+    "name": "belfast_sunset_puresky_2k-cube_posx.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "belfast_sunset_puresky_2k-cube_posx.png",
+      "size": 1886153,
+      "hash": "7765542a844286f224406028f640d8ce",
+      "variants": {},
+      "url": "assets/assets/materials/cubemap/Belfast%20Sunset%20HDR%20Cubemap/belfast_sunset_puresky_2k-cube_posx.png"
+    },
+    "sourceAsset": null
+  },
+  "225755150": {
+    "assetId": 225755150,
+    "name": "belfast_sunset_puresky_2k-cube_negz.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "belfast_sunset_puresky_2k-cube_negz.png",
+      "size": 1367074,
+      "hash": "33f5aeccfe4170463b74f737ec1a4a67",
+      "variants": {},
+      "url": "assets/assets/materials/cubemap/Belfast%20Sunset%20HDR%20Cubemap/belfast_sunset_puresky_2k-cube_negz.png"
+    },
+    "sourceAsset": null
+  },
+  "225755151": {
+    "assetId": 225755151,
+    "name": "belfast_sunset_puresky_2k-cube_negx.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "belfast_sunset_puresky_2k-cube_negx.png",
+      "size": 1607089,
+      "hash": "23f8956db41af6d695e690d113d35718",
+      "variants": {},
+      "url": "assets/assets/materials/cubemap/Belfast%20Sunset%20HDR%20Cubemap/belfast_sunset_puresky_2k-cube_negx.png"
+    },
+    "sourceAsset": null
+  },
+  "225755152": {
+    "assetId": 225755152,
+    "name": "belfast_sunset_puresky_2k-cube_negy.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "belfast_sunset_puresky_2k-cube_negy.png",
+      "size": 1000339,
+      "hash": "eda1a362425c6ac56d27877eb6b2916d",
+      "variants": {},
+      "url": "assets/assets/materials/cubemap/Belfast%20Sunset%20HDR%20Cubemap/belfast_sunset_puresky_2k-cube_negy.png"
+    },
+    "sourceAsset": null
+  },
+  "225756643": {
+    "assetId": 225756643,
+    "name": "MetalFlaks_Normal.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 10,
+      "rgbm": false,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "MetalFlaks_Normal.jpg",
+      "size": 189162,
+      "hash": "7699f66d07123c06ed5b7525da95e181",
+      "variants": {
+        "basis": {
+          "filename": "MetalFlaks_Normal.basis",
+          "hash": "1a68fea1651cad75de31ef9c12581011",
+          "size": 356220,
+          "sizeGzip": 356163,
+          "opt": 8,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Body/MetalFlaks_Normal.basis"
+        }
+      },
+      "url": "files/assets/225756643/1/MetalFlaks_Normal.jpg"
+    },
+    "sourceAsset": null
+  },
+  "225756644": {
+    "assetId": 225756644,
+    "name": "Fakes2.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 10,
+      "rgbm": false,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "Fakes2.jpg",
+      "size": 305524,
+      "hash": "be26c78e5224a01d40a09caec58033cf",
+      "variants": {
+        "basis": {
+          "filename": "Fakes2.basis",
+          "hash": "54c3a2e9441d0103644f39a994604536",
+          "size": 172833,
+          "sizeGzip": 172847,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Body/Fakes2.basis"
+        }
+      },
+      "url": "files/assets/225756644/1/Fakes2.jpg"
+    },
+    "sourceAsset": null
+  },
+  "225758301": {
+    "assetId": 225758301,
+    "name": "SM2_SeaFox368_Couch_VRayAOMap2.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_Couch_VRayAOMap2.png",
+      "hash": "62e7c786a0961a6b6bc50730d15b40a6",
+      "size": 358474,
+      "variants": {
+        "basis": {
+          "filename": "SM2_SeaFox368_Couch_VRayAOMap2.basis",
+          "hash": "f1664a6ae1ba59b68d0b740c45e2dbe5",
+          "size": 121134,
+          "sizeGzip": 121023,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Couch/SM2_SeaFox368_Couch_VRayAOMap2.basis"
+        }
+      },
+      "url": "files/assets/225758301/1/SM2_SeaFox368_Couch_VRayAOMap2.png"
+    },
+    "sourceAsset": null
+  },
+  "225769737": {
+    "assetId": 225769737,
+    "name": "SeaFox368_body.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SeaFox368_body.jpg",
+      "size": 36811,
+      "hash": "cb92ba74be2d05041afbff51ccb0df1b",
+      "variants": {
+        "basis": {
+          "filename": "SeaFox368_body.basis",
+          "hash": "af7bb4d305649f0fc8db6dc81eff1bf9",
+          "size": 41397,
+          "sizeGzip": 41295,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Cockpit/SeaFox368_body.basis"
+        }
+      },
+      "url": "files/assets/225769737/1/SeaFox368_body.jpg"
+    },
+    "sourceAsset": null
+  },
+  "226143512": {
+    "assetId": 226143512,
+    "name": "Object001CompleteMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Object001CompleteMap.png",
+      "hash": "3cea4c90e4ae96b96becf47df8b148da",
+      "size": 6147,
+      "variants": {
+        "basis": {
+          "filename": "Object001CompleteMap.basis",
+          "hash": "906ec18d0301844af316b7c8acf323c6",
+          "size": 30115,
+          "sizeGzip": 27879,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/FBX/Boat_Detail.fbx/Object001CompleteMap.basis"
+        }
+      },
+      "url": "files/assets/226143512/1/Object001CompleteMap.png"
+    },
+    "sourceAsset": null
+  },
+  "241112399": {
+    "assetId": 241112399,
+    "name": "abstract-splashed-watercolor-textured-background_53876-8698.avif",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "abstract-splashed-watercolor-textured-background_53876-8698.avif",
+      "size": 5894,
+      "hash": "63cda8b75a7c431948cfda545f28e0f3",
+      "variants": {},
+      "url": "assets/abstract-splashed-watercolor-textured-background_53876-8698.avif"
+    },
+    "sourceAsset": null
+  },
+  "241112574": {
+    "assetId": 241112574,
+    "name": "clouds-7722397_1280.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "clouds-7722397_1280.png",
+      "size": 1034666,
+      "hash": "e4558210c18eb399772ba69d991ff3af",
+      "variants": {},
+      "url": "assets/clouds-7722397_1280.png"
+    },
+    "sourceAsset": null
+  },
+  "246620420": {
+    "assetId": 246620420,
+    "name": "Untitled-1.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Untitled-1.png",
+      "size": 1984,
+      "hash": "1c85ddc5eb498188cf2da40315c549e9",
+      "variants": {
+        "basis": {
+          "filename": "Untitled-1.basis",
+          "hash": "bdeb8429ca1c469f20c723929b3d99db",
+          "size": 856,
+          "sizeGzip": 661,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "etc",
+          "noFlip": true,
+          "url": "assets/Tex/Body/Grey/Untitled-1.basis"
+        }
+      },
+      "url": "files/assets/246620420/1/Untitled-1.png"
+    },
+    "sourceAsset": null
+  },
+  "311203414": {
+    "assetId": 311203414,
+    "name": "Box001_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Box001_VRayAOMap.png",
+      "hash": "a7025ee8e7895ba1a5eaf1b066a94ce7",
+      "size": 344373,
+      "variants": {
+        "basis": {
+          "filename": "Box001_VRayAOMap.basis",
+          "hash": "13c60c6aecb3618d9f4cc4758fdd1d59",
+          "size": 1398458,
+          "sizeGzip": 487079,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "astc",
+          "noFlip": true,
+          "url": "assets/FBX/Boat_Base.fbx/Black_Strip/Box001_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/311203414/1/Box001_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "312673765": {
+    "assetId": 312673765,
+    "name": "sunflowers_puresky_2k-cube_posy.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_posy.png",
+      "size": 3437042,
+      "hash": "1c3874683555c0b7c947fba50ba0a885",
+      "variants": {},
+      "url": "assets/Sunflowers%20HDR%20Cubemap/sunflowers_puresky_2k-cube_posy.png"
+    },
+    "sourceAsset": null
+  },
+  "312673766": {
+    "assetId": 312673766,
+    "name": "sunflowers_puresky_2k-cube_posx.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_posx.png",
+      "size": 2790085,
+      "hash": "95186386e54b22c672b16ab83b6bba86",
+      "variants": {},
+      "url": "assets/Sunflowers%20HDR%20Cubemap/sunflowers_puresky_2k-cube_posx.png"
+    },
+    "sourceAsset": null
+  },
+  "312673767": {
+    "assetId": 312673767,
+    "name": "sunflowers_puresky_2k-cube_posz.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_posz.png",
+      "size": 2910977,
+      "hash": "83143bccd43c875aaff55a9c1d0bd939",
+      "variants": {},
+      "url": "assets/Sunflowers%20HDR%20Cubemap/sunflowers_puresky_2k-cube_posz.png"
+    },
+    "sourceAsset": null
+  },
+  "312673768": {
+    "assetId": 312673768,
+    "name": "sunflowers_puresky_2k-cube_negz.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_negz.png",
+      "size": 2425348,
+      "hash": "5b397401b568ef8473e74ab9578e4b7a",
+      "variants": {},
+      "url": "assets/Sunflowers%20HDR%20Cubemap/sunflowers_puresky_2k-cube_negz.png"
+    },
+    "sourceAsset": null
+  },
+  "312673769": {
+    "assetId": 312673769,
+    "name": "sunflowers_puresky_2k-cube_negy.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_negy.png",
+      "size": 1466842,
+      "hash": "eae5f16dad8292d9fa97360947496ec1",
+      "variants": {},
+      "url": "assets/Sunflowers%20HDR%20Cubemap/sunflowers_puresky_2k-cube_negy.png"
+    },
+    "sourceAsset": null
+  },
+  "312673770": {
+    "assetId": 312673770,
+    "name": "sunflowers_puresky_2k-cube_negx.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": true,
+      "mipmaps": true,
+      "srgb": false
+    },
+    "file": {
+      "filename": "sunflowers_puresky_2k-cube_negx.png",
+      "size": 2524331,
+      "hash": "400f6082fc520fd79b2b512ad034ea6b",
+      "variants": {},
+      "url": "assets/Sunflowers%20HDR%20Cubemap/sunflowers_puresky_2k-cube_negx.png"
+    },
+    "sourceAsset": null
+  },
+  "313163843": {
+    "assetId": 313163843,
+    "name": "01.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "01.png",
+      "size": 2071975,
+      "hash": "4bcb2dd906f1015e5a514678453a6d04",
+      "variants": {
+        "basis": {
+          "filename": "01.basis",
+          "hash": "1360f5c54c58f60f3f15894ce8f1ce76",
+          "size": 5592785,
+          "sizeGzip": 1919178,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "astc",
+          "noFlip": true,
+          "url": "assets/FBX/Boat_Base.fbx/Black_Strip/01.basis"
+        }
+      },
+      "url": "files/assets/313163843/1/01.png"
+    },
+    "sourceAsset": null
+  },
+  "313171930": {
+    "assetId": 313171930,
+    "name": "Box001_VRayAOMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Box001_VRayAOMap.png",
+      "hash": "a7025ee8e7895ba1a5eaf1b066a94ce7",
+      "size": 344373,
+      "variants": {
+        "basis": {
+          "filename": "Box001_VRayAOMap.basis",
+          "hash": "13c60c6aecb3618d9f4cc4758fdd1d59",
+          "size": 1398458,
+          "sizeGzip": 487079,
+          "opt": 0,
+          "quality": 192,
+          "compressionMode": "astc",
+          "noFlip": true,
+          "url": "assets/FBX/Boat_Base.fbx/White_Strip/Box001_VRayAOMap.basis"
+        }
+      },
+      "url": "files/assets/313171930/1/Box001_VRayAOMap.png"
+    },
+    "sourceAsset": null
+  },
+  "313171932": {
+    "assetId": 313171932,
+    "name": "Box001_Corona_NormalMap.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Box001_Corona_NormalMap.png",
+      "hash": "fa966dd8a913376199456dc081290c34",
+      "size": 679145,
+      "variants": {
+        "basis": {
+          "filename": "Box001_Corona_NormalMap.basis",
+          "hash": "d4c1c6b63e4729cfe98976d25c53fec1",
+          "size": 5592785,
+          "sizeGzip": 394823,
+          "opt": 8,
+          "quality": 128,
+          "compressionMode": "astc",
+          "noFlip": true,
+          "url": "assets/FBX/Boat_Base.fbx/White_Strip/Box001_Corona_NormalMap.basis"
+        }
+      },
+      "url": "files/assets/313171932/1/Box001_Corona_NormalMap.png"
+    },
+    "sourceAsset": null
+  },
+  "313171945": {
+    "assetId": 313171945,
+    "name": "02.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "02.png",
+      "size": 1888498,
+      "hash": "53905c24aaf723fd635361e3ad28acc7",
+      "variants": {
+        "basis": {
+          "filename": "02.basis",
+          "hash": "a250e0898ae0cf5ec3dd5b4c640972a6",
+          "size": 5592785,
+          "sizeGzip": 1923880,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "astc",
+          "noFlip": true,
+          "url": "assets/FBX/Boat_Base.fbx/White_Strip/02.basis"
+        }
+      },
+      "url": "files/assets/313171945/1/02.png"
+    },
+    "sourceAsset": null
+  },
+  "313287270": {
+    "assetId": 313287270,
+    "name": "Box001_Corona_Beauty.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Box001_Corona_Beauty.png",
+      "size": 1887660,
+      "hash": "1c55ee7fe77c3c9989a08b28d2f0f3a4",
+      "variants": {
+        "basis": {
+          "filename": "Box001_Corona_Beauty.basis",
+          "hash": "38e5754ec25ba17fdfc27ae5401fc5e4",
+          "size": 5592785,
+          "sizeGzip": 1928207,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "astc",
+          "noFlip": true,
+          "url": "assets/FBX/Boat_Base.fbx/White_Strip/Box001_Corona_Beauty.basis"
+        }
+      },
+      "url": "files/assets/313287270/1/Box001_Corona_Beauty.png"
+    },
+    "sourceAsset": null
+  },
+  "313287617": {
+    "assetId": 313287617,
+    "name": "Box001_Corona_Beauty.png",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Box001_Corona_Beauty.png",
+      "size": 1866133,
+      "hash": "99e0d27d14631fe9d0c4e2e4047e117a",
+      "variants": {
+        "basis": {
+          "filename": "Box001_Corona_Beauty.basis",
+          "hash": "79c86c1524cadfd7c92bc634b2798daf",
+          "size": 5592785,
+          "sizeGzip": 1909691,
+          "opt": 0,
+          "quality": 128,
+          "compressionMode": "astc",
+          "noFlip": true,
+          "url": "assets/FBX/Boat_Base.fbx/Black_Strip/Box001_Corona_Beauty.basis"
+        }
+      },
+      "url": "files/assets/313287617/1/Box001_Corona_Beauty.png"
+    },
+    "sourceAsset": null
+  },
+  "315919888": {
+    "assetId": 315919888,
+    "name": "01_Corona_NormalMap (1).jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "01_Corona_NormalMap (1).jpg",
+      "size": 15313,
+      "hash": "54db55fdb2e0ba1f868349337962f1cc",
+      "variants": {},
+      "url": "assets/FBX/Boat_Base.fbx/Black_Strip/01_Corona_NormalMap%20(1).jpg"
+    },
+    "sourceAsset": null
+  },
+  "315920267": {
+    "assetId": 315920267,
+    "name": "Box001_Corona_NormalMap.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Box001_Corona_NormalMap.jpg",
+      "size": 60433,
+      "hash": "60b27d64c58653a2211fcb969c35d62d",
+      "variants": {},
+      "url": "assets/FBX/Boat_Base.fbx/White_Strip/Box001_Corona_NormalMap.jpg"
+    },
+    "sourceAsset": null
+  },
+  "315920361": {
+    "assetId": 315920361,
+    "name": "SM2_SeaFox368_antenna_VRayRawTotalLightingMap.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "SM2_SeaFox368_antenna_VRayRawTotalLightingMap.jpg",
+      "size": 43244,
+      "hash": "223581e6fe70b566f87da69e6d2a7432",
+      "variants": {},
+      "url": "assets/Tex/Antenna/SM2_SeaFox368_antenna_VRayRawTotalLightingMap.jpg"
+    },
+    "sourceAsset": null
+  },
+  "317653720": {
+    "assetId": 317653720,
+    "name": "foam4.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "foam4.jpg",
+      "size": 458490,
+      "hash": "16202d24238c1078187ba9b0dc858bb1",
+      "variants": {},
+      "url": "assets/foam4.jpg"
+    },
+    "sourceAsset": null
+  },
+  "317653721": {
+    "assetId": 317653721,
+    "name": "foam1",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "foam1.jpg",
+      "size": 460995,
+      "hash": "c100b9f5cb6872f12f02771d2dc9be17",
+      "variants": {},
+      "url": "assets/foam1.jpg"
+    },
+    "sourceAsset": null
+  },
+  "317653722": {
+    "assetId": 317653722,
+    "name": "foam3.jpg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "foam3.jpg",
+      "size": 435614,
+      "hash": "693baf7bf40cb89a894099de97471bea",
+      "variants": {},
+      "url": "assets/foam3.jpg"
+    },
+    "sourceAsset": null
+  },
+  "317653723": {
+    "assetId": 317653723,
+    "name": "foam2",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "foam2.jpg",
+      "size": 587805,
+      "hash": "271b88155e213bf3f461ac3929debe55",
+      "variants": {},
+      "url": "assets/foam2.jpg"
+    },
+    "sourceAsset": null
+  },
+  "317809395": {
+    "assetId": 317809395,
+    "name": "oceanDetailNormal1",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "oceanDetailNormal1.png",
+      "size": 2269719,
+      "hash": "e9b11b960a57636d2f86c07ee3f6a721",
+      "variants": {},
+      "url": "assets/oceanDetailNormal1.png"
+    },
+    "sourceAsset": null
+  },
+  "317809396": {
+    "assetId": 317809396,
+    "name": "oceanDetailNormal2",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "oceanDetailNormal2.png",
+      "size": 2332942,
+      "hash": "614c348cea5bc8ccc25bedb69d4502ae",
+      "variants": {},
+      "url": "assets/oceanDetailNormal2.png"
+    },
+    "sourceAsset": null
+  },
+  "317825589": {
+    "assetId": 317825589,
+    "name": "Image_1.webp",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Image_1.webp",
+      "hash": "a6fd5f63fb23632720de6a095e4bacd6",
+      "size": 70120,
+      "variants": {},
+      "url": "assets/island.glb/Image_1.webp"
+    },
+    "sourceAsset": null
+  },
+  "317825591": {
+    "assetId": 317825591,
+    "name": "Image_5.jpeg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Image_5.jpeg",
+      "hash": "9eb1a11d8c269aee2eb7800faf0c05a0",
+      "size": 16134,
+      "variants": {},
+      "url": "assets/island.glb/Image_5.jpeg"
+    },
+    "sourceAsset": null
+  },
+  "317825592": {
+    "assetId": 317825592,
+    "name": "Image_6.jpeg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Image_6.jpeg",
+      "hash": "dce827092b6f99b4404af3d944e5be97",
+      "size": 636053,
+      "variants": {},
+      "url": "assets/island.glb/Image_6.jpeg"
+    },
+    "sourceAsset": null
+  },
+  "317825593": {
+    "assetId": 317825593,
+    "name": "Image_0.webp",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Image_0.webp",
+      "hash": "242238fc5d16eb3af0adf8f8f7c34008",
+      "size": 73644,
+      "variants": {},
+      "url": "assets/island.glb/Image_0.webp"
+    },
+    "sourceAsset": null
+  },
+  "317825594": {
+    "assetId": 317825594,
+    "name": "Image_9.webp",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Image_9.webp",
+      "hash": "bb2e52ff7e75f58ab649db946964735a",
+      "size": 88068,
+      "variants": {},
+      "url": "assets/island.glb/Image_9.webp"
+    },
+    "sourceAsset": null
+  },
+  "317825595": {
+    "assetId": 317825595,
+    "name": "Image_10.jpeg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Image_10.jpeg",
+      "hash": "0c97ba091d789bb189c43485f0600603",
+      "size": 876640,
+      "variants": {},
+      "url": "assets/island.glb/Image_10.jpeg"
+    },
+    "sourceAsset": null
+  },
+  "317825596": {
+    "assetId": 317825596,
+    "name": "Ground054_1K-JPG_Color.jpeg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Ground054_1K-JPG_Color.jpeg",
+      "hash": "06ed981c86defef7beb015a42d8ff173",
+      "size": 209986,
+      "variants": {},
+      "url": "assets/island.glb/Ground054_1K-JPG_Color.jpeg"
+    },
+    "sourceAsset": null
+  },
+  "317825600": {
+    "assetId": 317825600,
+    "name": "Ground054_1K-JPG_NormalGL.jpeg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": false,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Ground054_1K-JPG_NormalGL.jpeg",
+      "hash": "ceea7fa92cda0323dd32d3088fbeef92",
+      "size": 57317,
+      "variants": {},
+      "url": "assets/island.glb/Ground054_1K-JPG_NormalGL.jpeg"
+    },
+    "sourceAsset": null
+  },
+  "317825601": {
+    "assetId": 317825601,
+    "name": "Image_2.webp",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Image_2.webp",
+      "hash": "2ae13c83be2c68cdc9b4078f36efb5b3",
+      "size": 80326,
+      "variants": {},
+      "url": "assets/island.glb/Image_2.webp"
+    },
+    "sourceAsset": null
+  },
+  "317825603": {
+    "assetId": 317825603,
+    "name": "Image_8.jpeg",
+    "data": {
+      "addressu": "repeat",
+      "addressv": "repeat",
+      "minfilter": "linear_mip_linear",
+      "magfilter": "linear",
+      "anisotropy": 1,
+      "rgbm": false,
+      "srgb": true,
+      "mipmaps": true
+    },
+    "file": {
+      "filename": "Image_8.jpeg",
+      "hash": "5ad147a9dcec90022a8cee20b3992510",
+      "size": 48202,
+      "variants": {},
+      "url": "assets/island.glb/Image_8.jpeg"
+    },
+    "sourceAsset": null
+  }
+}

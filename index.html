@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Coastal Yacht Wraps | SeaFox 368 Configurator</title>
+<link rel="preload" href="./boats/Boat_Combined_From_FBX.glb" as="fetch" crossorigin>
+<link rel="preload" href="./playcanvas-v16/manifest.json" as="fetch" crossorigin>
+<script>
+(() => {
+  const ua = navigator.userAgent || '';
+  const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && (navigator.maxTouchPoints || 0) > 1);
+  const isAndroid = /Android/i.test(ua);
+  const coarse = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+  const smallScreen = Math.min(window.screen?.width || 9999, window.screen?.height || 9999) <= 900;
+  const isMobile = isIOS || isAndroid || /webOS|BlackBerry|IEMobile|Opera Mini|Mobile/i.test(ua) || (coarse && smallScreen);
+  window.__SEAFOX_DEVICE__ = {
+    isIOS,
+    isAndroid,
+    isMobile,
+    waterQuality: isMobile ? 'low' : 'high',
+    skyQuality: isMobile ? 'low' : 'medium',
+    pixelRatio: isIOS ? 0.72 : isMobile ? 0.78 : Math.min(window.devicePixelRatio || 1, 1),
+    maxTextureSize: isIOS ? 512 : isMobile ? 1024 : 0,
+    forceWebGL: isMobile,
+    disablePostProcessing: false
+  };
+})();
+</script>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;width:100%;height:100%;height:100dvh;overflow:hidden;background:#071620;color:white;font:13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overscroll-behavior:none}
+#app,#canvas,#container{position:absolute;inset:0;pointer-events:none}
+#app canvas,#canvas canvas,#container canvas,canvas{pointer-events:auto;touch-action:none}
+/* Hide all Water Pro demo overlays (WebGL badge, stats, demo panel, FPS/camera HUD) from frame 0 */
+body>div:not(#app):not(#canvas):not(#container):not(#brand):not(#seafox-loader),#boat-status,.wp-panel,[aria-label="Water demo controls"],.wp-fps,.wp-mode-seg,.wp-legend{display:none!important;visibility:hidden!important;pointer-events:none!important}
+/* Upgraded luxury Coastal Yacht Wraps brand mark */
+#brand{position:absolute;z-index:40;top:max(18px,env(safe-area-inset-top));left:max(24px,env(safe-area-inset-left));display:flex;flex-direction:column;align-items:center;gap:3px;pointer-events:none;user-select:none;filter:drop-shadow(0 2px 10px rgba(0,12,24,.55))}
+#brand .brand-icon{width:54px;height:18px;display:block;opacity:.95}
+#brand .brand-title{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;font-size:19px;font-weight:700;letter-spacing:.30em;text-indent:.30em;line-height:1;color:#f6fbff;text-transform:uppercase}
+#brand .brand-rule{width:100%;height:1px;background:linear-gradient(90deg,transparent,rgba(220,242,255,.75),transparent);margin:2px 0 1px}
+#brand .brand-sub{font-size:9px;font-weight:600;letter-spacing:.38em;text-indent:.38em;color:rgba(226,243,255,.88);text-transform:uppercase}
+/* Full-screen branded preloader until GLB + textures + 3 motors + camera are 100% ready */
+#seafox-loader{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:radial-gradient(circle at 50% 42%,#102e42 0%,#071620 75%);transition:opacity .45s ease,visibility .45s ease}
+#seafox-loader.hidden{opacity:0;visibility:hidden;pointer-events:none}
+#seafox-loader .loader-brand{display:flex;flex-direction:column;align-items:center;gap:5px}
+#seafox-loader .loader-icon{width:76px;height:26px}
+#seafox-loader .loader-title{font-size:24px;font-weight:700;letter-spacing:.34em;text-indent:.34em;color:#f6fbff}
+#seafox-loader .loader-rule{width:168px;height:1px;background:linear-gradient(90deg,transparent,rgba(180,224,248,.75),transparent);margin:2px 0}
+#seafox-loader .loader-sub{font-size:10px;font-weight:600;letter-spacing:.42em;text-indent:.42em;color:rgba(205,232,248,.82)}
+#seafox-loader .loader-bar{width:190px;height:3px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden;margin-top:6px}
+#seafox-loader .loader-bar::after{content:"";display:block;width:45%;height:100%;background:linear-gradient(90deg,transparent,#8bd6ff,#ffffff,#8bd6ff,transparent);border-radius:99px;animation:seafoxLoad 1.15s ease-in-out infinite}
+#seafox-loader .loader-text{font-size:11px;letter-spacing:.12em;color:rgba(216,236,248,.78);text-transform:uppercase}
+@keyframes seafoxLoad{0%{transform:translateX(-110%)}100%{transform:translateX(260%)}}
+#config{position:absolute;z-index:50;bottom:0;left:0;width:100%;background:transparent;padding:15px max(16px,calc((100vw - 1480px)/2)) calc(18px + env(safe-area-inset-bottom));pointer-events:none;opacity:0;transform:translateY(10px);transition:opacity .4s ease,transform .4s ease}
+#config.ready{opacity:1;transform:translateY(0)}
+#config>*{pointer-events:auto}
+#buttons{display:flex;gap:10px;max-width:1200px;margin:auto}
+button{cursor:pointer;color:inherit;font:inherit;user-select:none;transition:background .15s ease,transform .08s ease}
+button:active{transform:scale(.98)}
+#buttons button{flex:1;min-width:0;background:#526571;border:1px solid #ffffff30;padding:13px 12px;font-weight:700;white-space:nowrap;letter-spacing:.03em}
+#buttons button.active{border:1px solid #e4f3f8;box-shadow:inset 0 0 0 1px #ecf4f9;background:#5f7482}
+#buttons button:hover,.swatch:hover{background:#637987}
+#boat-back{flex:0.55!important}
+#boat-swatches{display:flex;gap:9px;max-width:1200px;margin:10px auto 0;overflow-x:auto;overflow-y:hidden;padding:2px 2px 10px;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;overscroll-behavior-x:contain;touch-action:pan-x;scrollbar-width:thin;scrollbar-color:#91a8ae transparent}
+#boat-swatches::-webkit-scrollbar{height:5px}
+#boat-swatches::-webkit-scrollbar-thumb{background:#91a8ae88;border-radius:99px}
+.swatch{flex:0 0 118px;min-height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;background:#425865b8;border:1px solid #ffffff25;padding:8px;scroll-snap-align:start}
+.swatch.selected{border-color:#fff;box-shadow:inset 0 0 0 1px #fff;background:#506a79d4}
+.swatch strong{font-size:11px;line-height:1.15;text-align:center}
+.colorchip{display:block;width:84px;height:55px;border:1px solid #ffffff25}
+@media(max-width:900px){
+  #config{padding:12px 12px calc(12px + env(safe-area-inset-bottom))}
+  #buttons{gap:6px}
+  #buttons button{font-size:12px;padding:11px 8px}
+  .swatch{flex-basis:104px;min-height:88px}
+  .colorchip{width:76px;height:48px}
+}
+@media(max-width:640px){
+  #brand{top:max(12px,env(safe-area-inset-top));left:max(14px,env(safe-area-inset-left));gap:2px}
+  #brand .brand-icon{width:42px;height:14px}
+  #brand .brand-title{font-size:14px;letter-spacing:.26em;text-indent:.26em}
+  #brand .brand-sub{font-size:7.5px;letter-spacing:.32em;text-indent:.32em}
+  #config{padding:10px 10px calc(10px + env(safe-area-inset-bottom))}
+  #buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  #buttons button{flex:none;width:100%;min-height:40px;font-size:11px;padding:9px 6px;white-space:normal;line-height:1.15}
+  #boat-quote{grid-column:span 2}
+  #boat-back{flex:none!important;grid-column:span 1}
+  #boat-swatches{gap:7px;margin-top:8px;padding:2px 1px 6px}
+  .swatch{flex:0 0 88px;min-height:78px;gap:6px;padding:6px}
+  .swatch strong{font-size:10px}
+  .colorchip{width:68px;height:40px}
+}
+@media(max-width:380px){
+  #config{padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+  #buttons{gap:5px}
+  #buttons button{min-height:36px;font-size:10px;padding:8px 4px}
+  .swatch{flex:0 0 80px;min-height:72px;padding:5px}
+  .colorchip{width:62px;height:36px}
+}
+@media(max-height:500px) and (orientation:landscape){
+  #brand{top:8px;left:12px}
+  #brand .brand-icon{width:36px;height:12px}
+  #brand .brand-title{font-size:12px}
+  #brand .brand-sub{font-size:7px}
+  #config{padding:6px 10px calc(6px + env(safe-area-inset-bottom))}
+  #buttons{display:flex;gap:6px}
+  #buttons button{flex:1;min-height:32px;font-size:10px;padding:7px 6px;white-space:nowrap}
+  #boat-quote{grid-column:auto}
+  #boat-back{flex:0.55!important;grid-column:auto}
+  #boat-swatches{gap:6px;margin-top:6px;padding:1px 1px 4px}
+  .swatch{flex:0 0 84px;min-height:58px;gap:4px;padding:4px}
+  .swatch strong{font-size:9.5px}
+  .colorchip{width:64px;height:28px}
+}
+</style></head><body><div id="app"></div><div id="canvas"></div><div id="container"></div>
+<div id="seafox-loader" role="status" aria-live="polite"><div class="loader-brand"><svg class="loader-icon" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14 25L36 25L56 11L76 15L86 22L106 20C96 27 83 30 66 30H22L14 25Z" fill="#e8f6ff"/><path d="M51 14L60 7H75L71 14" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 34C22 30 34 38 48 34C62 30 74 38 88 34C98 31 106 33 113 35" stroke="#7dd3fc" stroke-width="2.2" stroke-linecap="round"/></svg><span class="loader-title">COASTAL</span><span class="loader-rule"></span><span class="loader-sub">YACHT WRAPS</span></div><div class="loader-bar"></div><div class="loader-text" id="loader-text">Loading SeaFox 368…</div></div>
+<div id="brand"><svg class="brand-icon" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14 25L36 25L56 11L76 15L86 22L106 20C96 27 83 30 66 30H22L14 25Z" fill="#f0f9ff"/><path d="M51 14L60 7H75L71 14" stroke="#7dd3fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 34C22 30 34 38 48 34C62 30 74 38 88 34C98 31 106 33 113 35" stroke="#7dd3fc" stroke-width="2.4" stroke-linecap="round"/></svg><span class="brand-title">COASTAL</span><span class="brand-rule"></span><span class="brand-sub">YACHT WRAPS</span></div><div id="boat-status">Starting original Water Pro ocean…</div>
+<section id="config"><div id="buttons"><button data-tab="hull" class="active">HULL COLORS</button><button data-tab="stripe">STRIPE COLORS</button><button data-tab="floor">FLOOR MATERIALS</button><button id="boat-quote">GET QUOTE</button><button id="boat-back">BACK</button></div><div id="boat-swatches"></div></section>
+<script>window.addEventListener('error',e=>console.error('[SeaFox Runner]',e.message));window.addEventListener('unhandledrejection',e=>console.error('[SeaFox Runner PROMISE]',e.reason));</script>
+<script src="./playcanvas-material-loader.js"></script><script src="./boat-configurator.js"></script><script type="module" src="./original-waterpro.js"></script></body></html>
