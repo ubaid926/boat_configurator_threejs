@@ -70,7 +70,7 @@ window.SeaFoxPlayCanvasV16 = (() => {
         tex.repeat.set(tiling[0]??1,tiling[1]??1);
         tex.offset.set(offset[0]??0,offset[1]??0);
         tex.channel=uvIndex;
-        if(dev.isMobile) tex.anisotropy = 1;
+        tex.anisotropy = 4;
         if(isColor && 'SRGBColorSpace' in THREE)tex.colorSpace=THREE.SRGBColorSpace;
         if(!isColor && 'NoColorSpace' in THREE)tex.colorSpace=THREE.NoColorSpace;
         tex.needsUpdate=true;

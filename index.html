@@ -1,6 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Coastal Yacht Wraps | SeaFox 368 Configurator</title>
 <link rel="preload" href="./boats/Boat_Combined_From_FBX.glb" as="fetch" crossorigin>
 <link rel="preload" href="./playcanvas-v16/manifest.json" as="fetch" crossorigin>
+<link rel="preload" href="./playcanvas-v16/textures/313287270.png" as="image">
 <script>
 (() => {
   const ua = navigator.userAgent || '';
@@ -15,8 +16,8 @@
     isMobile,
     waterQuality: isMobile ? 'low' : 'high',
     skyQuality: isMobile ? 'low' : 'medium',
-    pixelRatio: isIOS ? 0.72 : isMobile ? 0.78 : Math.min(window.devicePixelRatio || 1, 1),
-    maxTextureSize: isIOS ? 512 : isMobile ? 1024 : 0,
+    pixelRatio: isIOS ? Math.min(window.devicePixelRatio || 1, 1.5) : isMobile ? Math.min(window.devicePixelRatio || 1, 1.6) : Math.min(window.devicePixelRatio || 1, 2),
+    maxTextureSize: isMobile ? 1024 : 0,
     forceWebGL: isMobile,
     disablePostProcessing: false
   };

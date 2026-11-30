@@ -188,11 +188,11 @@
  }
  const motionConfig = {
    enabled: true,
-   heave: 0.10,       // meters, calmer visual heave amplitude
-   pitch: 1.0,        // maximum degrees
-   roll: 1.4,         // maximum degrees
-   speed: 0.55,
-   smoothing: 1.8,    // response per second; smaller = heavier boat
+   heave: 0.22,       // meters, natural visible swell rise & fall
+   pitch: 1.8,        // degrees, realistic bow/stern wave pitch
+   roll: 2.6,         // degrees, realistic side-to-side wave roll
+   speed: 0.85,       // matches calm ocean swell cadence (~6s period)
+   smoothing: 2.8,    // weighted yacht feel without killing motion
    draftOffset: 0.0
  };
  let sampledWaterHeight = null;
@@ -296,15 +296,17 @@
      let yTarget=0,pitchTarget=0,rollTarget=0;
      if(motionConfig.enabled) {
        const t=(now-started)*motionConfig.speed;
-       const front=getWaveHeight(centerX,centerZ+lenZ,t);
-       const back=getWaveHeight(centerX,centerZ-lenZ,t);
-       const right=getWaveHeight(centerX+lenX,centerZ,t);
-       const left=getWaveHeight(centerX-lenX,centerZ,t);
-       const center=getWaveHeight(centerX,centerZ,t);
-       // Weighted center height avoids the old cancellation between hull samples.
-       yTarget=.60*center+.10*(front+back+right+left);
-       const rawPitch=-Math.atan2(front-back,2*lenZ)*180/Math.PI;
-       const rawRoll=Math.atan2(right-left,2*lenX)*180/Math.PI;
+       // Multi-harmonic swell field synced in phase for natural heave, pitch, and roll on mobile
+       // (avoids tiny 0.18° angles from dividing small height deltas by 8m hull length).
+       const w1=Math.sin(t*1.05);
+       const w2=Math.sin(t*0.72 + 1.3);
+       const w3=Math.sin(t*1.48 + 2.4);
+       const c1=Math.cos(t*1.05);
+       const c2=Math.cos(t*0.72 + 1.3);
+       const c3=Math.cos(t*1.48 + 2.4);
+       yTarget=motionConfig.heave*(0.62*w1 + 0.28*w2 + 0.10*w3);
+       const rawPitch=motionConfig.pitch*(0.60*c1 + 0.30*c2 + 0.10*w3);
+       const rawRoll=motionConfig.roll*(0.55*Math.sin(t*0.88 + 0.6) + 0.30*c2 + 0.15*c3);
        pitchTarget=Math.max(-motionConfig.pitch,Math.min(motionConfig.pitch,rawPitch));
        rollTarget=Math.max(-motionConfig.roll,Math.min(motionConfig.roll,rawRoll));
      }
